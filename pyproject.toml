@@ -1,0 +1,18 @@
+[project]
+name = "context-layer-demo"
+version = "0.1.0"
+description = "RAG vs context layer: semaglutide, 10 trials"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic-ai-slim[openai]>=2.79",
+    "streamlit>=1.50",
+    "networkx>=3.4",
+    "pandas",
+    "httpx",
+    "python-dotenv",
+    "chromadb>=1.5.9",
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,127 @@
+{
+ "ingredient": {
+  "rxcui": "1991302",
+  "name": "semaglutide"
+ },
+ "brands": [
+  {
+   "rxcui": "1991307",
+   "name": "Ozempic"
+  },
+  {
+   "rxcui": "2200645",
+   "name": "Rybelsus"
+  },
+  {
+   "rxcui": "2553502",
+   "name": "Wegovy"
+  }
+ ],
+ "clinical_drugs": [
+  {
+   "rxcui": "2200644",
+   "name": "semaglutide 14 MG Oral Tablet",
+   "dose_mg": 14.0,
+   "route": "oral"
+  },
+  {
+   "rxcui": "2200652",
+   "name": "semaglutide 3 MG Oral Tablet",
+   "dose_mg": 3.0,
+   "route": "oral"
+  },
+  {
+   "rxcui": "2200656",
+   "name": "semaglutide 7 MG Oral Tablet",
+   "dose_mg": 7.0,
+   "route": "oral"
+  },
+  {
+   "rxcui": "2398841",
+   "name": "3 ML semaglutide 1.34 MG/ML Pen Injector",
+   "dose_mg": 4.02,
+   "route": "subcutaneous"
+  },
+  {
+   "rxcui": "2553501",
+   "name": "0.5 ML semaglutide 0.5 MG/ML Auto-Injector",
+   "dose_mg": 0.25,
+   "route": "subcutaneous"
+  },
+  {
+   "rxcui": "2553601",
+   "name": "0.5 ML semaglutide 1 MG/ML Auto-Injector",
+   "dose_mg": 0.5,
+   "route": "subcutaneous"
+  },
+  {
+   "rxcui": "2553802",
+   "name": "0.5 ML semaglutide 2 MG/ML Auto-Injector",
+   "dose_mg": 1.0,
+   "route": "subcutaneous"
+  },
+  {
+   "rxcui": "2553901",
+   "name": "0.75 ML semaglutide 2.27 MG/ML Auto-Injector",
+   "dose_mg": 1.7,
+   "route": "subcutaneous"
+  },
+  {
+   "rxcui": "2554102",
+   "name": "0.75 ML semaglutide 3.2 MG/ML Auto-Injector",
+   "dose_mg": 2.4,
+   "route": "subcutaneous"
+  },
+  {
+   "rxcui": "2599362",
+   "name": "3 ML semaglutide 2.68 MG/ML Pen Injector",
+   "dose_mg": 8.04,
+   "route": "subcutaneous"
+  },
+  {
+   "rxcui": "2619152",
+   "name": "0.25 MG, 0.5 MG Dose 3 ML semaglutide 0.68 MG/ML Pen Injector",
+   "dose_mg": 0.25,
+   "route": "subcutaneous"
+  },
+  {
+   "rxcui": "2707547",
+   "name": "semaglutide 1.5 MG Oral Tablet",
+   "dose_mg": 1.5,
+   "route": "oral"
+  },
+  {
+   "rxcui": "2707551",
+   "name": "semaglutide 4 MG Oral Tablet",
+   "dose_mg": 4.0,
+   "route": "oral"
+  },
+  {
+   "rxcui": "2707555",
+   "name": "semaglutide 9 MG Oral Tablet",
+   "dose_mg": 9.0,
+   "route": "oral"
+  },
+  {
+   "rxcui": "2730163",
+   "name": "semaglutide 25 MG Oral Tablet",
+   "dose_mg": 25.0,
+   "route": "oral"
+  },
+  {
+   "rxcui": "2739768",
+   "name": "0.75 ML semaglutide 9.6 MG/ML Auto-Injector",
+   "dose_mg": 7.2,
+   "route": "subcutaneous"
+  },
+  {
+   "rxcui": "2745801",
+   "name": "3 ML semaglutide 3.2 MG/ML Pen Injector",
+   "dose_mg": 9.6,
+   "route": "subcutaneous"
+  }
+ ],
+ "comparators": {
+  "liraglutide": "475968"
+ }
+}

@@ -1,0 +1,3269 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT02054897",
+   "orgStudyIdInfo": {
+    "id": "NN9535-3623"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "2013-000632-94",
+     "type": "EUDRACT_NUMBER"
+    },
+    {
+     "id": "U1111-1139-3090",
+     "type": "OTHER",
+     "domain": "WHO"
+    },
+    {
+     "id": "JapicCTI-142442",
+     "type": "REGISTRY",
+     "domain": "JAPIC"
+    }
+   ],
+   "organization": {
+    "fullName": "Novo Nordisk A/S",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "Efficacy and Safety of Semaglutide Once-weekly Versus Placebo in Drug-na\u00efve Subjects With Type 2 Diabetes",
+   "officialTitle": "Efficacy and Safety of Semaglutide Once-weekly Versus Placebo in Drug-na\u00efve Subjects With Type 2 Diabetes",
+   "acronym": "SUSTAIN\u21221"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2019-05",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2014-02-03",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2015-05-08",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2015-05-08",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2014-02-03",
+   "studyFirstSubmitQcDate": "2014-02-03",
+   "studyFirstPostDateStruct": {
+    "date": "2014-02-04",
+    "type": "ESTIMATED"
+   },
+   "resultsFirstSubmitDate": "2017-12-22",
+   "resultsFirstSubmitQcDate": "2017-12-22",
+   "resultsFirstPostDateStruct": {
+    "date": "2018-01-23",
+    "type": "ACTUAL"
+   },
+   "dispFirstSubmitDate": "2016-03-17",
+   "dispFirstSubmitQcDate": "2016-03-17",
+   "dispFirstPostDateStruct": {
+    "date": "2016-04-15",
+    "type": "ESTIMATED"
+   },
+   "lastUpdateSubmitDate": "2019-05-28",
+   "lastUpdatePostDateStruct": {
+    "date": "2019-06-12",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "Novo Nordisk A/S",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": false
+  },
+  "descriptionModule": {
+   "briefSummary": "This trial is conducted globally. The aim of this trial is to investigate efficacy and safety of semaglutide once-weekly versus placebo in drug-na\u00efve subjects with type 2 diabetes. (SUSTAIN\u2122 1-Monotherapy)."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Diabetes",
+    "Diabetes Mellitus, Type 2"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE3"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "DOUBLE",
+     "whoMasked": [
+      "PARTICIPANT",
+      "INVESTIGATOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 388,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Semaglutide 1.0 mg",
+     "type": "EXPERIMENTAL",
+     "interventionNames": [
+      "Drug: semaglutide"
+     ]
+    },
+    {
+     "label": "Semaglutide 0.5 mg",
+     "type": "EXPERIMENTAL",
+     "interventionNames": [
+      "Drug: semaglutide"
+     ]
+    },
+    {
+     "label": "Semaglutide placebo 1.0 mg",
+     "type": "PLACEBO_COMPARATOR",
+     "interventionNames": [
+      "Drug: placebo"
+     ]
+    },
+    {
+     "label": "Semaglutide placebo 0.5 mg",
+     "type": "PLACEBO_COMPARATOR",
+     "interventionNames": [
+      "Drug: placebo"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "semaglutide",
+     "description": "Once weekly, administrated subcutaneously (s.c. under the skin)",
+     "armGroupLabels": [
+      "Semaglutide 0.5 mg",
+      "Semaglutide 1.0 mg"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "placebo",
+     "description": "Once weekly, administrated subcutaneously (s.c. under the skin)",
+     "armGroupLabels": [
+      "Semaglutide placebo 0.5 mg",
+      "Semaglutide placebo 1.0 mg"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Change in HbA1c (Glycosylated Haemoglobin)",
+     "description": "Change from baseline (week 0) in HbA1c was evaluated after 30 weeks of treatment. Missing data were imputed from a mixed model for repeated measurements with treatment and country as fixed factors and baseline value as covariate, all nested within visit.",
+     "timeFrame": "Week 0, week 30"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Change in Body Weight",
+     "description": "Change from baseline (week 0) in body weight was evaluated after 30 weeks of treatment. Missing data were imputed from a mixed model for repeated measurements with treatment and country as fixed factors and baseline value as covariate, all nested within visit.",
+     "timeFrame": "Week 0, week 30"
+    },
+    {
+     "measure": "Change in Fasting Plasma Glucose (FPG)",
+     "description": "Change from baseline (week 0) in FPG was evaluated after 30 weeks of treatment. Missing data were imputed from a mixed model for repeated measurements with treatment and country as fixed factors and baseline value as covariate, all nested within visit.",
+     "timeFrame": "Week 0, week 30"
+    },
+    {
+     "measure": "Change in Systolic and Diastolic Blood Pressure",
+     "description": "Change from baseline (week 0) in systolic and diastolic blood pressure was evaluated after 30 weeks of treatment. Missing data were imputed from a mixed model for repeated measurements with treatment and country as fixed factors and baseline value as covariate, all nested within visit.",
+     "timeFrame": "Week 0, week 30"
+    },
+    {
+     "measure": "Subjects Who Achieve (Yes/no):HbA1c Below 7.0% (53 mmol/Mol) American Diabetes Association Target",
+     "description": "Percentage of subjects who achieve (yes/no): HbA1c below 7.0% (53 mmol/mol) American Diabetes Association target after 30 weeks' treatment. Missing HbA1c data imputed from a mixed model for repeated measurements with treatment and country as fixed factors and baseline value as covariate, all nested within visit.",
+     "timeFrame": "At 30 weeks of treatment"
+    },
+    {
+     "measure": "Subjects Who Achieve (Yes/no):HbA1c Below or Equal to 6.5% (48 mmol/Mol) American Association of Clinical Endocrinologists Target",
+     "description": "Percentage of subjects who achieve (yes/no): HbA1c below 6.5% (48 mmol/mol) American Diabetes Association target after 30 weeks' treatment. Missing HbA1c data imputed from a mixed model for repeated measurements with treatment and country as fixed factors and baseline value as covariate, all nested within visit.",
+     "timeFrame": "At 30 weeks of treatment"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria: - For Japan only: Male or female, age above or equal to 20 years at the time of signing inform consent - Subjects diagnosed with type 2 diabetes and treated with diet and exercise for at least 30 days before screening - HbA1c 7.0 - 10.0 % (53 - 86 mmol/mol) (both inclusive) Exclusion Criteria: - Female who is pregnant, breast-feeding or intends to become pregnant or is of child-bearing potential and not using adequate contraceptive method (adequate contraceptive measures as required by local regulation or practice) throughout the trial including the 5 week follow-up period. United Kingdom: Adequate contraceptive measures are defined as established use of oral, injected or implanted hormonal methods of contraception, placement of an intrauterine device or intrauterine system, barrier methods of contraception (condom or occlusive cap with spermicidal foam/gel/film/cream/suppository), male sterilisation (where partner is sole partner of subject), or true abstinence (when in line with preferred and usual lifestyle) - Any chronic disorder or severe disease which, in the opinion of the investigator, might jeopardise subject's safety or compliance with the protocol - Treatment with any glucose lowering agent(s) in a period of 90 days prior to screening. An exception is short-term treatment (no longer than 7 days in total) with insulin in connection with inter-current illness - History of chronic or idiopathic acute pancreatitis - Screening calcitonin value above or equal to 50 ng/L (pg/mL) - Personal or family history of medullary thyroid carcinoma or multiple endocrine neoplasia syndrome type 2 (MEN 2) - Impaired renal function defined as eGFR (estimated glomerular filtration rate ) below 30 mL/min/1.73 m\\^2 per modification of diet in renal disease (MDRD) formula (4 variable version) - Acute coronary or cerebrovascular event within 90 days before randomisation - Heart failure, New York Heart Association class IV",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "Global Clinical Registry (GCR, 1452)",
+     "affiliation": "Novo Nordisk A/S",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Anniston",
+     "state": "Alabama",
+     "zip": "36207",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.65983,
+      "lon": -85.83163
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Birmingham",
+     "state": "Alabama",
+     "zip": "35216",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.52066,
+      "lon": -86.80249
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Pell City",
+     "state": "Alabama",
+     "zip": "35128",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.58621,
+      "lon": -86.28609
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Hawaiian Gardens",
+     "state": "California",
+     "zip": "90716",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.8314,
+      "lon": -118.07284
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Lomita",
+     "state": "California",
+     "zip": "90717",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.79224,
+      "lon": -118.31507
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Los Angeles",
+     "state": "California",
+     "zip": "90057",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.05223,
+      "lon": -118.24368
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Montclair",
+     "state": "California",
+     "zip": "91763",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.07751,
+      "lon": -117.68978
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Northridge",
+     "state": "California",
+     "zip": "91324",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.22834,
+      "lon": -118.53675
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Colorado Springs",
+     "state": "Colorado",
+     "zip": "80920",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.83388,
+      "lon": -104.82136
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Boynton Beach",
+     "state": "Florida",
+     "zip": "33472",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.52535,
+      "lon": -80.06643
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Jacksonville",
+     "state": "Florida",
+     "zip": "32277",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.33218,
+      "lon": -81.65565
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33015",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33143",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33144",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33173",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Miami",
+     "state": "Florida",
+     "zip": "33174",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.77427,
+      "lon": -80.19366
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Miami Lakes",
+     "state": "Florida",
+     "zip": "33016",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 25.90871,
+      "lon": -80.30866
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Pembroke Pines",
+     "state": "Florida",
+     "zip": "33026",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.00315,
+      "lon": -80.22394
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Savannah",
+     "state": "Georgia",
+     "zip": "31406",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.08354,
+      "lon": -81.09983
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Brownsburg",
+     "state": "Indiana",
+     "zip": "46112",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.84338,
+      "lon": -86.39777
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Franklin",
+     "state": "Indiana",
+     "zip": "46131",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.48061,
+      "lon": -86.05499
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Wichita",
+     "state": "Kansas",
+     "zip": "67226",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.69224,
+      "lon": -97.33754
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Lexington",
+     "state": "Kentucky",
+     "zip": "40504",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 37.98869,
+      "lon": -84.47772
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Olive Branch",
+     "state": "Mississippi",
+     "zip": "38654",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.96176,
+      "lon": -89.82953
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Billings",
+     "state": "Montana",
+     "zip": "59101",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 45.78329,
+      "lon": -108.50069
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Omaha",
+     "state": "Nebraska",
+     "zip": "68144",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 41.25626,
+      "lon": -95.94043
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Belvidere",
+     "state": "New Jersey",
+     "zip": "07823",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.82982,
+      "lon": -75.07767
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Albuquerque",
+     "state": "New Mexico",
+     "zip": "87102",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.08449,
+      "lon": -106.65114
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Charlotte",
+     "state": "North Carolina",
+     "zip": "28277",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 35.22709,
+      "lon": -80.84313
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Whiteville",
+     "state": "North Carolina",
+     "zip": "28472",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.33878,
+      "lon": -78.70307
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Cincinnati",
+     "state": "Ohio",
+     "zip": "45255",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.12711,
+      "lon": -84.51439
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Delaware",
+     "state": "Ohio",
+     "zip": "43015",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.29867,
+      "lon": -83.06797
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Levittown",
+     "state": "Pennsylvania",
+     "zip": "19056",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 40.15511,
+      "lon": -74.82877
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Spartanburg",
+     "state": "South Carolina",
+     "zip": "29303",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.94957,
+      "lon": -81.93205
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Dallas",
+     "state": "Texas",
+     "zip": "75230",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.78306,
+      "lon": -96.80667
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Sealy",
+     "state": "Texas",
+     "zip": "77474",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.78079,
+      "lon": -96.15718
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Sugar Land",
+     "state": "Texas",
+     "zip": "77478",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.61968,
+      "lon": -95.63495
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Sugar Land",
+     "state": "Texas",
+     "zip": "77479",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 29.61968,
+      "lon": -95.63495
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Vancouver",
+     "state": "British Columbia",
+     "zip": "V6J 1S3",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 49.24966,
+      "lon": -123.11934
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Winnipeg",
+     "state": "Manitoba",
+     "zip": "R2V 4W3",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 49.8844,
+      "lon": -97.14704
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "London",
+     "state": "Ontario",
+     "zip": "N6P 1A9",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 42.98339,
+      "lon": -81.23304
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Toronto",
+     "state": "Ontario",
+     "zip": "M3J 1N2",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 43.65333,
+      "lon": -79.38389
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Montreal",
+     "state": "Quebec",
+     "zip": "H4A 3T2",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.50884,
+      "lon": -73.58781
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Pointe-Claire",
+     "state": "Quebec",
+     "zip": "H9R 4S3",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 45.44868,
+      "lon": -73.81669
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Trois-Rivi\u00e8res",
+     "state": "Quebec",
+     "zip": "G8T 7A1",
+     "country": "Canada",
+     "geoPoint": {
+      "lat": 46.34515,
+      "lon": -72.5477
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Catania",
+     "zip": "95122",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 37.49223,
+      "lon": 15.07041
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Pisa",
+     "zip": "56124",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 43.70853,
+      "lon": 10.4036
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Roma",
+     "zip": "00133",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 44.99364,
+      "lon": 11.10642
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Rome",
+     "zip": "00168",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 41.89193,
+      "lon": 12.51133
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Siena",
+     "zip": "53100",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 43.31822,
+      "lon": 11.33064
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Terni",
+     "zip": "05100",
+     "country": "Italy",
+     "geoPoint": {
+      "lat": 42.56335,
+      "lon": 12.64329
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Kyoto-shi, Kyoto",
+     "zip": "606-8507",
+     "country": "Japan"
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Suita-shi, Osaka",
+     "zip": "565-0853",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 34.69379,
+      "lon": 135.50107
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Tokyo",
+     "zip": "103-0027",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.6895,
+      "lon": 139.69171
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Tokyo",
+     "zip": "103-0028",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.6895,
+      "lon": 139.69171
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Tokyo",
+     "zip": "160-0008",
+     "country": "Japan",
+     "geoPoint": {
+      "lat": 35.6895,
+      "lon": 139.69171
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Monterrey",
+     "state": "Nuevo Le\u00f3n",
+     "zip": "64620",
+     "country": "Mexico",
+     "geoPoint": {
+      "lat": 25.68435,
+      "lon": -100.31721
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Ciudad Madero",
+     "state": "Tamaulipas",
+     "zip": "89440",
+     "country": "Mexico",
+     "geoPoint": {
+      "lat": 22.2475,
+      "lon": -97.83665
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Aguascalientes",
+     "zip": "20230",
+     "country": "Mexico",
+     "geoPoint": {
+      "lat": 21.88262,
+      "lon": -102.2843
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Oradea",
+     "state": "Bihor County",
+     "zip": "410469",
+     "country": "Romania",
+     "geoPoint": {
+      "lat": 47.0458,
+      "lon": 21.91833
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Bucharest",
+     "zip": "010507",
+     "country": "Romania",
+     "geoPoint": {
+      "lat": 44.43225,
+      "lon": 26.10626
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Bucharest",
+     "zip": "13682",
+     "country": "Romania",
+     "geoPoint": {
+      "lat": 44.43225,
+      "lon": 26.10626
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Buz\u0103u",
+     "zip": "120203",
+     "country": "Romania",
+     "geoPoint": {
+      "lat": 45.15,
+      "lon": 26.83333
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Galati",
+     "zip": "800578",
+     "country": "Romania",
+     "geoPoint": {
+      "lat": 45.43687,
+      "lon": 28.05028
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Arkhangelsk",
+     "zip": "163001",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 64.5461,
+      "lon": 40.55183
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Arkhangelsk",
+     "zip": "163045",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 64.5461,
+      "lon": 40.55183
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Chelyabinsk",
+     "zip": "454048",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 55.1611,
+      "lon": 61.42877
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Kazan'",
+     "zip": "420073",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 55.78874,
+      "lon": 49.12214
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Novosibirsk",
+     "zip": "630047",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 55.02259,
+      "lon": 82.93175
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Saint Petersburg",
+     "zip": "194358",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 59.93863,
+      "lon": 30.31413
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Saint-Petesburg",
+     "zip": "195257",
+     "country": "Russia"
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Saratov",
+     "zip": "410053",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 51.54048,
+      "lon": 45.9901
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Stavropol",
+     "zip": "355035",
+     "country": "Russia",
+     "geoPoint": {
+      "lat": 45.03442,
+      "lon": 41.9642
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Port Elizabeth",
+     "state": "Eastern Cape",
+     "zip": "6014",
+     "country": "South Africa",
+     "geoPoint": {
+      "lat": -33.96109,
+      "lon": 25.61494
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Bloemfontein",
+     "state": "Free State",
+     "zip": "9301",
+     "country": "South Africa",
+     "geoPoint": {
+      "lat": -29.12107,
+      "lon": 26.214
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Johannesburg",
+     "state": "Gauteng",
+     "zip": "1818",
+     "country": "South Africa",
+     "geoPoint": {
+      "lat": -26.20227,
+      "lon": 28.04363
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Johannesburg",
+     "state": "Gauteng",
+     "zip": "1827",
+     "country": "South Africa",
+     "geoPoint": {
+      "lat": -26.20227,
+      "lon": 28.04363
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Krugersdorp",
+     "state": "Gauteng",
+     "zip": "1739",
+     "country": "South Africa",
+     "geoPoint": {
+      "lat": -26.08577,
+      "lon": 27.77515
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Pretoria",
+     "state": "Gauteng",
+     "zip": "0084",
+     "country": "South Africa",
+     "geoPoint": {
+      "lat": -25.74486,
+      "lon": 28.18783
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Vrededorp",
+     "state": "Gauteng",
+     "zip": "2129",
+     "country": "South Africa",
+     "geoPoint": {
+      "lat": -26.2,
+      "lon": 28.08333
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Durban",
+     "state": "KwaZulu-Natal",
+     "zip": "4450",
+     "country": "South Africa",
+     "geoPoint": {
+      "lat": -29.8579,
+      "lon": 31.0292
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "eMkhomazi",
+     "state": "KwaZulu-Natal",
+     "zip": "4170",
+     "country": "South Africa",
+     "geoPoint": {
+      "lat": -30.20672,
+      "lon": 30.79641
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Cardiff",
+     "zip": "CF5 4AD",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.48,
+      "lon": -3.18
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Dundee",
+     "zip": "DD2 5NH",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 56.46913,
+      "lon": -2.97489
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "St Helens",
+     "zip": "WA9 3DA",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 53.45,
+      "lon": -2.73333
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Swansea",
+     "zip": "SA2 8PP",
+     "country": "United Kingdom",
+     "geoPoint": {
+      "lat": 51.62079,
+      "lon": -3.94323
+     }
+    }
+   ]
+  },
+  "referencesModule": {
+   "references": [
+    {
+     "pmid": "30047216",
+     "type": "BACKGROUND",
+     "citation": "Overgaard RV, Lindberg SO, Thielke D. Impact on HbA1c and body weight of switching from other GLP-1 receptor agonists to semaglutide: A model-based approach. Diabetes Obes Metab. 2019 Jan;21(1):43-51. doi: 10.1111/dom.13479. Epub 2018 Aug 23."
+    },
+    {
+     "pmid": "30938762",
+     "type": "BACKGROUND",
+     "citation": "Fonseca VA, Capehorn MS, Garg SK, Jodar Gimeno E, Hansen OH, Holst AG, Nayak G, Seufert J. Reductions in Insulin Resistance are Mediated Primarily via Weight Loss in Subjects With Type 2 Diabetes on Semaglutide. J Clin Endocrinol Metab. 2019 Sep 1;104(9):4078-4086. doi: 10.1210/jc.2018-02685."
+    },
+    {
+     "pmid": "30865526",
+     "type": "BACKGROUND",
+     "citation": "Rodbard HW, Bellary S, Hramiak I, Seino Y, Silver R, Damgaard LH, Nayak G, Zacho J, Aroda VR. GREATER COMBINED REDUCTIONS IN HbA1C >/=1.0% AND WEIGHT >/=5.0% WITH SEMAGLUTIDE VERSUS COMPARATORS IN TYPE 2 DIABETES. Endocr Pract. 2019 Jun;25(6):589-597. doi: 10.4158/EP-2018-0444. Epub 2019 Mar 13."
+    },
+    {
+     "pmid": "28110911",
+     "type": "RESULT",
+     "citation": "Sorli C, Harashima SI, Tsoukas GM, Unger J, Karsbol JD, Hansen T, Bain SC. Efficacy and safety of once-weekly semaglutide monotherapy versus placebo in patients with type 2 diabetes (SUSTAIN 1): a double-blind, randomised, placebo-controlled, parallel-group, multinational, multicentre phase 3a trial. Lancet Diabetes Endocrinol. 2017 Apr;5(4):251-260. doi: 10.1016/S2213-8587(17)30013-X. Epub 2017 Jan 17."
+    },
+    {
+     "pmid": "29687620",
+     "type": "RESULT",
+     "citation": "Warren M, Chaykin L, Trachtenbarg D, Nayak G, Wijayasinghe N, Cariou B. Semaglutide as a therapeutic option for elderly patients with type 2 diabetes: Pooled analysis of the SUSTAIN 1-5 trials. Diabetes Obes Metab. 2018 Sep;20(9):2291-2297. doi: 10.1111/dom.13331. Epub 2018 Jun 7."
+    },
+    {
+     "pmid": "29748996",
+     "type": "RESULT",
+     "citation": "Petri KCC, Ingwersen SH, Flint A, Zacho J, Overgaard RV. Exposure-response analysis for evaluation of semaglutide dose levels in type 2 diabetes. Diabetes Obes Metab. 2018 Sep;20(9):2238-2245. doi: 10.1111/dom.13358. Epub 2018 Jun 15."
+    },
+    {
+     "pmid": "29766634",
+     "type": "RESULT",
+     "citation": "Ahren B, Atkin SL, Charpentier G, Warren ML, Wilding JPH, Birch S, Holst AG, Leiter LA. Semaglutide induces weight loss in subjects with type 2 diabetes regardless of baseline BMI or gastrointestinal adverse events in the SUSTAIN 1 to 5 trials. Diabetes Obes Metab. 2018 Sep;20(9):2210-2219. doi: 10.1111/dom.13353. Epub 2018 Jun 12."
+    },
+    {
+     "pmid": "29862621",
+     "type": "RESULT",
+     "citation": "DeVries JH, Desouza C, Bellary S, Unger J, Hansen OKH, Zacho J, Woo V. Achieving glycaemic control without weight gain, hypoglycaemia, or gastrointestinal adverse events in type 2 diabetes in the SUSTAIN clinical trial programme. Diabetes Obes Metab. 2018 Oct;20(10):2426-2434. doi: 10.1111/dom.13396. Epub 2018 Jul 9."
+    },
+    {
+     "pmid": "29907893",
+     "type": "RESULT",
+     "citation": "Carlsson Petri KC, Ingwersen SH, Flint A, Zacho J, Overgaard RV. Semaglutide s.c. Once-Weekly in Type 2 Diabetes: A Population Pharmacokinetic Analysis. Diabetes Ther. 2018 Aug;9(4):1533-1547. doi: 10.1007/s13300-018-0458-5. Epub 2018 Jun 15."
+    },
+    {
+     "pmid": "30615985",
+     "type": "RESULT",
+     "citation": "Aroda VR, Ahmann A, Cariou B, Chow F, Davies MJ, Jodar E, Mehta R, Woo V, Lingvay I. Comparative efficacy, safety, and cardiovascular outcomes with once-weekly subcutaneous semaglutide in the treatment of type 2 diabetes: Insights from the SUSTAIN 1-7 trials. Diabetes Metab. 2019 Oct;45(5):409-418. doi: 10.1016/j.diabet.2018.12.001. Epub 2019 Jan 4."
+    },
+    {
+     "pmid": "32998732",
+     "type": "DERIVED",
+     "citation": "Husain M, Bain SC, Holst AG, Mark T, Rasmussen S, Lingvay I. Effects of semaglutide on risk of cardiovascular events across a continuum of cardiovascular risk: combined post hoc analysis of the SUSTAIN and PIONEER trials. Cardiovasc Diabetol. 2020 Sep 30;19(1):156. doi: 10.1186/s12933-020-01106-4."
+    },
+    {
+     "pmid": "31903692",
+     "type": "DERIVED",
+     "citation": "Husain M, Bain SC, Jeppesen OK, Lingvay I, Sorrig R, Treppendahl MB, Vilsboll T. Semaglutide (SUSTAIN and PIONEER) reduces cardiovascular events in type 2 diabetes across varying cardiovascular risk. Diabetes Obes Metab. 2020 Mar;22(3):442-451. doi: 10.1111/dom.13955. Epub 2020 Feb 5."
+    },
+    {
+     "pmid": "31769496",
+     "type": "DERIVED",
+     "citation": "DeSouza C, Cariou B, Garg S, Lausvig N, Navarria A, Fonseca V. Efficacy and Safety of Semaglutide for Type 2 Diabetes by Race and Ethnicity: A Post Hoc Analysis of the SUSTAIN Trials. J Clin Endocrinol Metab. 2020 Feb 1;105(2):dgz072. doi: 10.1210/clinem/dgz072."
+    }
+   ],
+   "seeAlsoLinks": [
+    {
+     "label": "Clinical Trials at Novo Nordisk",
+     "url": "http://novonordisk-trials.com"
+    }
+   ]
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "recruitmentDetails": "Out of 87 sites, selected for recruitment, 72 sites in 8 countries randomised subjects: Canada: 7 sites; Italy: 6 sites; Japan: 5 sites; Mexico: 2 sites; Russian Federation: 8 sites; South Africa: 8 sites; United Kingdom: 4 sites; United States: 32 sites.",
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "Semaglutide 0.5 mg",
+     "description": "Subjects were given 0.25 mg semaglutide once weekly subcutaneous (s.c.; under the skin) injections for 4 weeks followed by 0.5 mg semaglutide once weekly for the remaining 26 weeks of the treatment period."
+    },
+    {
+     "id": "FG001",
+     "title": "Semaglutide 1.0 mg",
+     "description": "Subjects were given 0.25 mg semaglutide once weekly s.c. injection for 4 weeks, 0.5 mg semaglutide once weekly s.c. injections for the next 4 weeks followed by 1.0 mg semaglutide once weekly s.c. injections for the remaining 22 weeks of the treatment period."
+    },
+    {
+     "id": "FG002",
+     "title": "Placebo",
+     "description": "Subjects were randomised to either of the 2 placebo arms (i.e., semaglutide placebo 0.5 mg and semaglutide placebo 1.0 mg) and then pooled for data analysis.\n\n1. Placebo 0.5 mg arm: Subjects were given 0.25 mg placebo once weekly s.c. injections for 4 weeks followed by 0.5 mg placebo once weekly s.c. injections for the remaining 26 weeks of the treatment period.\n2. Placebo 1.0 mg arm: Subjects were given 0.25 mg placebo once weekly s.c. injections for 4 weeks, 0.5 mg placebo once weekly s.c. injections for the next 4 weeks followed by 1.0 mg placebo once weekly s.c. injections for the remaining 22 weeks of the treatment period."
+    }
+   ],
+   "periods": [
+    {
+     "title": "Overall Study",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "129"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "130"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "129"
+        }
+       ]
+      },
+      {
+       "type": "Exposed",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "128"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "130"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "129"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "119"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "123"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "117"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "10"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "7"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "12"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "2"
+        }
+       ]
+      },
+      {
+       "type": "Missing follow-up information",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "3"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "5"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "3"
+        }
+       ]
+      },
+      {
+       "type": "Lost to Follow-up",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "4"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "7"
+        }
+       ]
+      },
+      {
+       "type": "Randomized but not exposed",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "1"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "0"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "0"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "populationDescription": "Full analysis set (FAS) included all randomised subjects who had received at least 1 dose of randomised semaglutide (s.c.) or placebo.",
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "Semaglutide 0.5 mg",
+     "description": "Subjects were given 0.25 mg semaglutide once weekly s.c. injection for 4 weeks followed by 0.5 mg semaglutide once weekly s.c. injections for the remaining 26 weeks of the treatment period."
+    },
+    {
+     "id": "BG001",
+     "title": "Semaglutide 1.0 mg",
+     "description": "Subjects were given 0.25 mg semaglutide once weekly s.c. injection for 4 weeks, 0.5 mg semaglutide once weekly s.c. injections for the next 4 weeks followed by 1.0 mg semaglutide once weekly s.c. injections for the remaining 22 weeks of the treatment period."
+    },
+    {
+     "id": "BG002",
+     "title": "Placebo",
+     "description": "Subjects were randomised to either of the 2 placebo arms (i.e., semaglutide placebo 0.5 mg and semaglutide placebo 1.0 mg) and then pooled for data analysis.\n\n1. Placebo 0.5 mg arm: Subjects were given 0.25 mg placebo once weekly s.c. injections for 4 weeks followed by 0.5 mg placebo once weekly s.c. injections for the remaining 26 weeks of the treatment period.\n2. Placebo 1.0 mg arm: Subjects were given 0.25 mg placebo once weekly s.c. injections for 4 weeks, 0.5 mg placebo once weekly s.c. injections for the next 4 weeks followed by 1.0 mg placebo once weekly s.c. injections for the remaining 22 weeks of the treatment period."
+    },
+    {
+     "id": "BG003",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "128"
+      },
+      {
+       "groupId": "BG001",
+       "value": "130"
+      },
+      {
+       "groupId": "BG002",
+       "value": "129"
+      },
+      {
+       "groupId": "BG003",
+       "value": "387"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Continuous",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "Years",
+     "classes": [
+      {
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "128"
+          },
+          {
+           "groupId": "BG001",
+           "value": "130"
+          },
+          {
+           "groupId": "BG002",
+           "value": "129"
+          },
+          {
+           "groupId": "BG003",
+           "value": "387"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "54.6",
+           "spread": "11.1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "52.7",
+           "spread": "11.9"
+          },
+          {
+           "groupId": "BG002",
+           "value": "53.9",
+           "spread": "11.0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "53.7",
+           "spread": "11.3"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "128"
+          },
+          {
+           "groupId": "BG001",
+           "value": "130"
+          },
+          {
+           "groupId": "BG002",
+           "value": "129"
+          },
+          {
+           "groupId": "BG003",
+           "value": "387"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "68"
+          },
+          {
+           "groupId": "BG001",
+           "value": "50"
+          },
+          {
+           "groupId": "BG002",
+           "value": "59"
+          },
+          {
+           "groupId": "BG003",
+           "value": "177"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "60"
+          },
+          {
+           "groupId": "BG001",
+           "value": "80"
+          },
+          {
+           "groupId": "BG002",
+           "value": "70"
+          },
+          {
+           "groupId": "BG003",
+           "value": "210"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Glycosylated haemoglobin (HbA1c)",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "percentage of HbA1c",
+     "classes": [
+      {
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "128"
+          },
+          {
+           "groupId": "BG001",
+           "value": "130"
+          },
+          {
+           "groupId": "BG002",
+           "value": "129"
+          },
+          {
+           "groupId": "BG003",
+           "value": "387"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "8.09",
+           "spread": "0.89"
+          },
+          {
+           "groupId": "BG001",
+           "value": "8.12",
+           "spread": "0.81"
+          },
+          {
+           "groupId": "BG002",
+           "value": "7.95",
+           "spread": "0.85"
+          },
+          {
+           "groupId": "BG003",
+           "value": "8.05",
+           "spread": "0.85"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Fasting plasma glucose",
+     "populationDescription": "Number of subjects analysed=subjects with data available for fasting plasma glucose at baseline.",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "mmol/L",
+     "classes": [
+      {
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "125"
+          },
+          {
+           "groupId": "BG001",
+           "value": "129"
+          },
+          {
+           "groupId": "BG002",
+           "value": "127"
+          },
+          {
+           "groupId": "BG003",
+           "value": "381"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "9.66",
+           "spread": "2.77"
+          },
+          {
+           "groupId": "BG001",
+           "value": "9.90",
+           "spread": "2.50"
+          },
+          {
+           "groupId": "BG002",
+           "value": "9.68",
+           "spread": "2.77"
+          },
+          {
+           "groupId": "BG003",
+           "value": "9.75",
+           "spread": "2.67"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Body weight",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "kilogram(s)",
+     "classes": [
+      {
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "128"
+          },
+          {
+           "groupId": "BG001",
+           "value": "130"
+          },
+          {
+           "groupId": "BG002",
+           "value": "129"
+          },
+          {
+           "groupId": "BG003",
+           "value": "387"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "89.81",
+           "spread": "22.96"
+          },
+          {
+           "groupId": "BG001",
+           "value": "96.87",
+           "spread": "25.59"
+          },
+          {
+           "groupId": "BG002",
+           "value": "89.05",
+           "spread": "22.16"
+          },
+          {
+           "groupId": "BG003",
+           "value": "91.93",
+           "spread": "23.83"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Diastolic blood pressure",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "mmHg",
+     "classes": [
+      {
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "128"
+          },
+          {
+           "groupId": "BG001",
+           "value": "130"
+          },
+          {
+           "groupId": "BG002",
+           "value": "129"
+          },
+          {
+           "groupId": "BG003",
+           "value": "387"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "79.52",
+           "spread": "9.06"
+          },
+          {
+           "groupId": "BG001",
+           "value": "79.25",
+           "spread": "8.52"
+          },
+          {
+           "groupId": "BG002",
+           "value": "79.14",
+           "spread": "8.39"
+          },
+          {
+           "groupId": "BG003",
+           "value": "79.30",
+           "spread": "8.64"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Systolic blood pressure",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "mmHg",
+     "classes": [
+      {
+       "denoms": [
+        {
+         "units": "Participants",
+         "counts": [
+          {
+           "groupId": "BG000",
+           "value": "128"
+          },
+          {
+           "groupId": "BG001",
+           "value": "130"
+          },
+          {
+           "groupId": "BG002",
+           "value": "129"
+          },
+          {
+           "groupId": "BG003",
+           "value": "387"
+          }
+         ]
+        }
+       ],
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "127.87",
+           "spread": "13.15"
+          },
+          {
+           "groupId": "BG001",
+           "value": "128.89",
+           "spread": "12.92"
+          },
+          {
+           "groupId": "BG002",
+           "value": "129.57",
+           "spread": "13.50"
+          },
+          {
+           "groupId": "BG003",
+           "value": "128.78",
+           "spread": "13.18"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Change in HbA1c (Glycosylated Haemoglobin)",
+     "description": "Change from baseline (week 0) in HbA1c was evaluated after 30 weeks of treatment. Missing data were imputed from a mixed model for repeated measurements with treatment and country as fixed factors and baseline value as covariate, all nested within visit.",
+     "populationDescription": "Full analysis set",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "Percentage of HbA1c",
+     "timeFrame": "Week 0, week 30",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 0.5 mg",
+       "description": "Subjects were given 0.25 mg semaglutide once weekly s.c. injection for 4 weeks followed by 0.5 mg semaglutide once weekly s.c. injections for the remaining 26 weeks of the treatment period."
+      },
+      {
+       "id": "OG001",
+       "title": "Semaglutide 1.0 mg",
+       "description": "Subjects were given 0.25 mg semaglutide once weekly s.c. injection for 4 weeks, 0.5 mg semaglutide once weekly s.c. injections for the next 4 weeks followed by 1.0 mg semaglutide once weekly s.c. injections for the remaining 22 weeks of the treatment period."
+      },
+      {
+       "id": "OG002",
+       "title": "Placebo",
+       "description": "Subjects were randomised to either of the 2 placebo arms (i.e., semaglutide placebo 0.5 mg and semaglutide placebo 1.0 mg) and then pooled for data analysis.\n\n1. Placebo 0.5 mg arm: Subjects were given 0.25 mg placebo once weekly s.c. injections for 4 weeks followed by 0.5 mg placebo once weekly s.c. injections for the remaining 26 weeks of the treatment period.\n2. Placebo 1.0 mg arm: Subjects were given 0.25 mg placebo once weekly s.c. injections for 4 weeks, 0.5 mg placebo once weekly s.c. injections for the next 4 weeks followed by 1.0 mg placebo once weekly s.c. injections for the remaining 22 weeks of the treatment period."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "128"
+        },
+        {
+         "groupId": "OG001",
+         "value": "130"
+        },
+        {
+         "groupId": "OG002",
+         "value": "129"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-1.47",
+           "spread": "1.02"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-1.56",
+           "spread": "1.26"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-0.00",
+           "spread": "0.90"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG001",
+        "OG002"
+       ],
+       "groupDescription": "For the primary HbA1c endpoint, superiority was planned to be tested for semaglutide 1.0 mg versus placebo. The post-baseline responses were analysed using a mixed model for repeated measurements with treatment and country as fixed factors and baseline value as covariate, all nested within visit.",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "Superiority for change in HbA1c was claimed if the upper limit of the 2-sided 95% confidence interval (CI) for the estimated difference was below 0%.",
+       "pValue": "< 0.0001",
+       "statisticalMethod": "Mixed Models Analysis",
+       "paramType": "Treatment difference",
+       "paramValue": "-1.53",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-1.81",
+       "ciUpperLimit": "-1.25",
+       "estimateComment": "Semaglutide 1.0 mg minus Placebo"
+      },
+      {
+       "groupIds": [
+        "OG000",
+        "OG002"
+       ],
+       "groupDescription": "For the primary HbA1c endpoint, superiority was planned to be tested for semaglutide 0.5 mg versus placebo, if superiority for semaglutide 1.0 mg was concluded. The post-baseline responses were analysed using a mixed model for repeated measurements with treatment and country as fixed factors and baseline value as covariate, all nested within visit.",
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "Superiority for change in HbA1c was claimed if the upper limit of the 2-sided 95% CI for the estimated difference was below 0%.",
+       "pValue": "< 0.0001",
+       "statisticalMethod": "Mixed Models Analysis",
+       "paramType": "Treatment difference",
+       "paramValue": "-1.43",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-1.71",
+       "ciUpperLimit": "-1.15",
+       "estimateComment": "Semaglutide 0.5 mg minus Placebo"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change in Body Weight",
+     "description": "Change from baseline (week 0) in body weight was evaluated after 30 weeks of treatment. Missing data were imputed from a mixed model for repeated measurements with treatment and country as fixed factors and baseline value as covariate, all nested within visit.",
+     "populationDescription": "Full analysis set",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "kilogram(s)",
+     "timeFrame": "Week 0, week 30",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 0.5 mg",
+       "description": "Subjects were given 0.25 mg semaglutide once weekly s.c. injection for 4 weeks followed by 0.5 mg semaglutide once weekly s.c. injections for the remaining 26 weeks of the treatment period."
+      },
+      {
+       "id": "OG001",
+       "title": "Semaglutide 1.0 mg",
+       "description": "Subjects were given 0.25 mg semaglutide once weekly s.c. injection for 4 weeks, 0.5 mg semaglutide once weekly s.c. injections for the next 4 weeks followed by 1.0 mg semaglutide once weekly s.c. injections for the remaining 22 weeks of the treatment period."
+      },
+      {
+       "id": "OG002",
+       "title": "Placebo",
+       "description": "Subjects were randomised to either of the 2 placebo arms (i.e., semaglutide placebo 0.5 mg and semaglutide placebo 1.0 mg) and then pooled for data analysis.\n\n1. Placebo 0.5 mg arm: Subjects were given 0.25 mg placebo once weekly s.c. injections for 4 weeks followed by 0.5 mg placebo once weekly s.c. injections for the remaining 26 weeks of the treatment period.\n2. Placebo 1.0 mg arm: Subjects were given 0.25 mg placebo once weekly s.c. injections for 4 weeks, 0.5 mg placebo once weekly s.c. injections for the next 4 weeks followed by 1.0 mg placebo once weekly s.c. injections for the remaining 22 weeks of the treatment period."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "128"
+        },
+        {
+         "groupId": "OG001",
+         "value": "130"
+        },
+        {
+         "groupId": "OG002",
+         "value": "129"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-3.68",
+           "spread": "4.03"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-4.67",
+           "spread": "5.19"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-0.89",
+           "spread": "3.46"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change in Fasting Plasma Glucose (FPG)",
+     "description": "Change from baseline (week 0) in FPG was evaluated after 30 weeks of treatment. Missing data were imputed from a mixed model for repeated measurements with treatment and country as fixed factors and baseline value as covariate, all nested within visit.",
+     "populationDescription": "Full analysis set. Number of subject analysed=subjects who contributed to the analysis.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "mmol/L",
+     "timeFrame": "Week 0, week 30",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 0.5 mg",
+       "description": "Subjects were given 0.25 mg semaglutide once weekly s.c. injection for 4 weeks followed by 0.5 mg semaglutide once weekly s.c. injections for the remaining 26 weeks of the treatment period."
+      },
+      {
+       "id": "OG001",
+       "title": "Semaglutide 1.0 mg",
+       "description": "Subjects were given 0.25 mg semaglutide once weekly s.c. injection for 4 weeks, 0.5 mg semaglutide once weekly s.c. injections for the next 4 weeks followed by 1.0 mg semaglutide once weekly s.c. injections for the remaining 22 weeks of the treatment period."
+      },
+      {
+       "id": "OG002",
+       "title": "Placebo",
+       "description": "Subjects were randomised to either of the 2 placebo arms (i.e., semaglutide placebo 0.5 mg and semaglutide placebo 1.0 mg) and then pooled for data analysis.\n\n1. Placebo 0.5 mg arm: Subjects were given 0.25 mg placebo once weekly s.c. injections for 4 weeks followed by 0.5 mg placebo once weekly s.c. injections for the remaining 26 weeks of the treatment period.\n2. Placebo 1.0 mg arm: Subjects were given 0.25 mg placebo once weekly s.c. injections for 4 weeks, 0.5 mg placebo once weekly s.c. injections for the next 4 weeks followed by 1.0 mg placebo once weekly s.c. injections for the remaining 22 weeks of the treatment period."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "125"
+        },
+        {
+         "groupId": "OG001",
+         "value": "129"
+        },
+        {
+         "groupId": "OG002",
+         "value": "127"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-2.41",
+           "spread": "2.55"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-2.39",
+           "spread": "2.74"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-0.55",
+           "spread": "2.2"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change in Systolic and Diastolic Blood Pressure",
+     "description": "Change from baseline (week 0) in systolic and diastolic blood pressure was evaluated after 30 weeks of treatment. Missing data were imputed from a mixed model for repeated measurements with treatment and country as fixed factors and baseline value as covariate, all nested within visit.",
+     "populationDescription": "Full analysis set",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "mmHg",
+     "timeFrame": "Week 0, week 30",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 0.5 mg",
+       "description": "Subjects were given 0.25 mg semaglutide once weekly s.c. injection for 4 weeks followed by 0.5 mg semaglutide once weekly s.c. injections for the remaining 26 weeks of the treatment period."
+      },
+      {
+       "id": "OG001",
+       "title": "Semaglutide 1.0 mg",
+       "description": "Subjects were given 0.25 mg semaglutide once weekly s.c. injection for 4 weeks, 0.5 mg semaglutide once weekly s.c. injections for the next 4 weeks followed by 1.0 mg semaglutide once weekly s.c. injections for the remaining 22 weeks of the treatment period."
+      },
+      {
+       "id": "OG002",
+       "title": "Placebo",
+       "description": "Subjects were randomised to either of the 2 placebo arms (i.e., semaglutide placebo 0.5 mg and semaglutide placebo 1.0 mg) and then pooled for data analysis.\n\n1. Placebo 0.5 mg arm: Subjects were given 0.25 mg placebo once weekly s.c. injections for 4 weeks followed by 0.5 mg placebo once weekly s.c. injections for the remaining 26 weeks of the treatment period.\n2. Placebo 1.0 mg arm: Subjects were given 0.25 mg placebo once weekly s.c. injections for 4 weeks, 0.5 mg placebo once weekly s.c. injections for the next 4 weeks followed by 1.0 mg placebo once weekly s.c. injections for the remaining 22 weeks of the treatment period."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "128"
+        },
+        {
+         "groupId": "OG001",
+         "value": "130"
+        },
+        {
+         "groupId": "OG002",
+         "value": "129"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Systolic blood pressure",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-2.29",
+           "spread": "12.58"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-2.74",
+           "spread": "11.58"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-2.01",
+           "spread": "11.23"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Diastolic blood pressure",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.73",
+           "spread": "6.88"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.22",
+           "spread": "7.6"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.60",
+           "spread": "7.59"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Subjects Who Achieve (Yes/no):HbA1c Below 7.0% (53 mmol/Mol) American Diabetes Association Target",
+     "description": "Percentage of subjects who achieve (yes/no): HbA1c below 7.0% (53 mmol/mol) American Diabetes Association target after 30 weeks' treatment. Missing HbA1c data imputed from a mixed model for repeated measurements with treatment and country as fixed factors and baseline value as covariate, all nested within visit.",
+     "populationDescription": "Full analysis set",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "Percentage of subjects",
+     "timeFrame": "At 30 weeks of treatment",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 0.5 mg",
+       "description": "Subjects were given 0.25 mg semaglutide once weekly s.c. injection for 4 weeks followed by 0.5 mg semaglutide once weekly s.c. injections for the remaining 26 weeks of the treatment period."
+      },
+      {
+       "id": "OG001",
+       "title": "Semaglutide 1.0 mg",
+       "description": "Subjects were given 0.25 mg semaglutide once weekly s.c. injection for 4 weeks, 0.5 mg semaglutide once weekly s.c. injections for the next 4 weeks followed by 1.0 mg semaglutide once weekly s.c. injections for the remaining 22 weeks of the treatment period."
+      },
+      {
+       "id": "OG002",
+       "title": "Placebo",
+       "description": "Subjects were randomised to either of the 2 placebo arms (i.e., semaglutide placebo 0.5 mg and semaglutide placebo 1.0 mg) and then pooled for data analysis.\n\n1. Placebo 0.5 mg arm: Subjects were given 0.25 mg placebo once weekly s.c. injections for 4 weeks followed by 0.5 mg placebo once weekly s.c. injections for the remaining 26 weeks of the treatment period.\n2. Placebo 1.0 mg arm: Subjects were given 0.25 mg placebo once weekly s.c. injections for 4 weeks, 0.5 mg placebo once weekly s.c. injections for the next 4 weeks followed by 1.0 mg placebo once weekly s.c. injections for the remaining 22 weeks of the treatment period."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "128"
+        },
+        {
+         "groupId": "OG001",
+         "value": "130"
+        },
+        {
+         "groupId": "OG002",
+         "value": "129"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Yes",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "74.2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "72.3"
+          },
+          {
+           "groupId": "OG002",
+           "value": "24.8"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "No",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "25.8"
+          },
+          {
+           "groupId": "OG001",
+           "value": "27.7"
+          },
+          {
+           "groupId": "OG002",
+           "value": "75.2"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Subjects Who Achieve (Yes/no):HbA1c Below or Equal to 6.5% (48 mmol/Mol) American Association of Clinical Endocrinologists Target",
+     "description": "Percentage of subjects who achieve (yes/no): HbA1c below 6.5% (48 mmol/mol) American Diabetes Association target after 30 weeks' treatment. Missing HbA1c data imputed from a mixed model for repeated measurements with treatment and country as fixed factors and baseline value as covariate, all nested within visit.",
+     "populationDescription": "Full analysis set",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "Percentage of subjects",
+     "timeFrame": "At 30 weeks of treatment",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 0.5 mg",
+       "description": "Subjects were given 0.25 mg semaglutide once weekly s.c. injection for 4 weeks followed by 0.5 mg semaglutide once weekly s.c. injections for the remaining 26 weeks of the treatment period."
+      },
+      {
+       "id": "OG001",
+       "title": "Semaglutide 1.0 mg",
+       "description": "Subjects were given 0.25 mg semaglutide once weekly s.c. injection for 4 weeks, 0.5 mg semaglutide once weekly s.c. injections for the next 4 weeks followed by 1.0 mg semaglutide once weekly s.c. injections for the remaining 22 weeks of the treatment period."
+      },
+      {
+       "id": "OG002",
+       "title": "Placebo",
+       "description": "Subjects were randomised to either of the 2 placebo arms (i.e., semaglutide placebo 0.5 mg and semaglutide placebo 1.0 mg) and then pooled for data analysis.\n\n1. Placebo 0.5 mg arm: Subjects were given 0.25 mg placebo once weekly s.c. injections for 4 weeks followed by 0.5 mg placebo once weekly s.c. injections for the remaining 26 weeks of the treatment period.\n2. Placebo 1.0 mg arm: Subjects were given 0.25 mg placebo once weekly s.c. injections for 4 weeks, 0.5 mg placebo once weekly s.c. injections for the next 4 weeks followed by 1.0 mg placebo once weekly s.c. injections for the remaining 22 weeks of the treatment period."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "128"
+        },
+        {
+         "groupId": "OG001",
+         "value": "130"
+        },
+        {
+         "groupId": "OG002",
+         "value": "129"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Yes",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "59.4"
+          },
+          {
+           "groupId": "OG001",
+           "value": "60.0"
+          },
+          {
+           "groupId": "OG002",
+           "value": "13.2"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "No",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "40.6"
+          },
+          {
+           "groupId": "OG001",
+           "value": "40.0"
+          },
+          {
+           "groupId": "OG002",
+           "value": "86.8"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "5",
+   "timeFrame": "From the first trial product administration (in week 0) till the date of the end-of-treatment follow-up visit (in week 35 + the 7-day visit window) or on the date of the last trial product administration plus 42 days (5 weeks plus the 7 days visit window)",
+   "description": "Safety analysis set (SAS) included all randomised subjects who had received at least 1 dose of randomised semaglutide or placebo.",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "Semaglutide 0.5 mg",
+     "description": "Subjects were given 0.25 mg semaglutide once weekly s.c. injection for 4 weeks followed by 0.5 mg semaglutide once weekly s.c. injections for the remaining 26 weeks of the treatment period.",
+     "seriousNumAffected": 7,
+     "seriousNumAtRisk": 128,
+     "otherNumAffected": 53,
+     "otherNumAtRisk": 128
+    },
+    {
+     "id": "EG001",
+     "title": "Semaglutide 1.0 mg",
+     "description": "Subjects were given 0.25 mg semaglutide once weekly s.c. injection for 4 weeks, 0.5 mg semaglutide once weekly s.c. injections for the next 4 weeks followed by 1.0 mg semaglutide once weekly s.c. injections for the remaining 22 weeks of the treatment period.",
+     "seriousNumAffected": 7,
+     "seriousNumAtRisk": 130,
+     "otherNumAffected": 47,
+     "otherNumAtRisk": 130
+    },
+    {
+     "id": "EG002",
+     "title": "Placebo",
+     "description": "Subjects were randomised to either of the 2 placebo arms (i.e., semaglutide placebo 0.5 mg and semaglutide placebo 1.0 mg) and then pooled for data analysis.\n\n1. Placebo 0.5 mg arm: Subjects were given 0.25 mg placebo once weekly s.c. injections for 4 weeks followed by 0.5 mg placebo once weekly s.c. injections for the remaining 26 weeks of the treatment period.\n2. Placebo 1.0 mg arm: Subjects were given 0.25 mg placebo once weekly s.c. injections for 4 weeks, 0.5 mg placebo once weekly s.c. injections for the next 4 weeks followed by 1.0 mg placebo once weekly s.c. injections for the remaining 22 weeks of the treatment period.",
+     "seriousNumAffected": 5,
+     "seriousNumAtRisk": 129,
+     "otherNumAffected": 27,
+     "otherNumAtRisk": 129
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "Acute myocardial infarction",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Anaemia",
+     "organSystem": "Blood and lymphatic system disorders",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Breast cancer",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Calculus ureteric",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Cholelithiasis",
+     "organSystem": "Hepatobiliary disorders",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Coronary revascularisation",
+     "organSystem": "Surgical and medical procedures",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Cystitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Encephalitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Gastric bypass",
+     "organSystem": "Surgical and medical procedures",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Gastric haemorrhage",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Gastritis",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Inflammation",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Lobar pneumonia",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Mental disorder",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Musculoskeletal chest pain",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Oesophagitis",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Pericarditis",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Postmenopausal haemorrhage",
+     "organSystem": "Reproductive system and breast disorders",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Prostate cancer",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Subcutaneous abscess",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Transient ischaemic attack",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Wound",
+     "organSystem": "Injury, poisoning and procedural complications",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 129
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "Constipation",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 9,
+       "numAffected": 8,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 1,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Diarrhoea",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 27,
+       "numAffected": 16,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 19,
+       "numAffected": 14,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Dyspepsia",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 13,
+       "numAffected": 7,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Headache",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 43,
+       "numAffected": 15,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 18,
+       "numAffected": 9,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 13,
+       "numAffected": 8,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Lipase increased",
+     "organSystem": "Investigations",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 10,
+       "numAffected": 8,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Nasopharyngitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 7,
+       "numAffected": 6,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 9,
+       "numAffected": 6,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 9,
+       "numAffected": 7,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Nausea",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 44,
+       "numAffected": 26,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 46,
+       "numAffected": 31,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 12,
+       "numAffected": 10,
+       "numAtRisk": 129
+      }
+     ]
+    },
+    {
+     "term": "Vomiting",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 18",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 11,
+       "numAffected": 5,
+       "numAtRisk": 128
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 15,
+       "numAffected": 9,
+       "numAtRisk": 130
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 129
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictionType": "OTHER",
+    "restrictiveAgreement": true,
+    "otherDetails": "At the end of the trial, one or more scientific publications may be prepared collaboratively by the investigator(s) and Novo Nordisk. Novo Nordisk reserves the right to postpone publication and/or communication for up to 60 days to protect intellectual property"
+   },
+   "pointOfContact": {
+    "title": "Clinical Reporting Anchor and Disclosure (1452)",
+    "organization": "Novo Nordisk A/S",
+    "email": "clinicaltrials@novonordisk.com"
+   }
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-08"
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D003920",
+     "term": "Diabetes Mellitus"
+    },
+    {
+     "id": "D003924",
+     "term": "Diabetes Mellitus, Type 2"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D044882",
+     "term": "Glucose Metabolism Disorders"
+    },
+    {
+     "id": "D008659",
+     "term": "Metabolic Diseases"
+    },
+    {
+     "id": "D009750",
+     "term": "Nutritional and Metabolic Diseases"
+    },
+    {
+     "id": "D004700",
+     "term": "Endocrine System Diseases"
+    }
+   ]
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "C000591245",
+     "term": "semaglutide"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}

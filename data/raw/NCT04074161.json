@@ -1,0 +1,5427 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT04074161",
+   "orgStudyIdInfo": {
+    "id": "NN9536-4576"
+   },
+   "secondaryIdInfos": [
+    {
+     "id": "U1111-1233-0977",
+     "type": "OTHER",
+     "domain": "World Health Organization (WHO)"
+    }
+   ],
+   "organization": {
+    "fullName": "Novo Nordisk A/S",
+    "class": "INDUSTRY"
+   },
+   "briefTitle": "Research Study to Investigate How Well Semaglutide Works Compared to Liraglutide in People Living With Overweight or Obesity",
+   "officialTitle": "Effect and Safety of Subcutaneous Semaglutide 2.4 mg Once Weekly Compared to Liraglutide 3.0 mg Once Daily on Weight Management in Subjects With Overweight or Obesity",
+   "acronym": "STEP 8"
+  },
+  "statusModule": {
+   "statusVerifiedDate": "2023-05",
+   "overallStatus": "COMPLETED",
+   "expandedAccessInfo": {
+    "hasExpandedAccess": false
+   },
+   "startDateStruct": {
+    "date": "2019-09-11",
+    "type": "ACTUAL"
+   },
+   "primaryCompletionDateStruct": {
+    "date": "2021-03-27",
+    "type": "ACTUAL"
+   },
+   "completionDateStruct": {
+    "date": "2021-05-11",
+    "type": "ACTUAL"
+   },
+   "studyFirstSubmitDate": "2019-08-28",
+   "studyFirstSubmitQcDate": "2019-08-28",
+   "studyFirstPostDateStruct": {
+    "date": "2019-08-29",
+    "type": "ACTUAL"
+   },
+   "resultsFirstSubmitDate": "2022-03-21",
+   "resultsFirstSubmitQcDate": "2022-04-26",
+   "resultsFirstPostDateStruct": {
+    "date": "2022-04-27",
+    "type": "ACTUAL"
+   },
+   "lastUpdateSubmitDate": "2023-05-18",
+   "lastUpdatePostDateStruct": {
+    "date": "2023-05-19",
+    "type": "ACTUAL"
+   }
+  },
+  "sponsorCollaboratorsModule": {
+   "responsibleParty": {
+    "type": "SPONSOR"
+   },
+   "leadSponsor": {
+    "name": "Novo Nordisk A/S",
+    "class": "INDUSTRY"
+   }
+  },
+  "oversightModule": {
+   "oversightHasDmc": false,
+   "isFdaRegulatedDrug": true,
+   "isFdaRegulatedDevice": false
+  },
+  "descriptionModule": {
+   "briefSummary": "This study will look at participants' body weight from the start to the end of the study. The study will last for about 1\u00bd years. This is to compare the effect on body weight in people taking semaglutide once a week or people taking liraglutide once every day. Participants will either get semaglutide, liraglutide or \"dummy\" medicine. Which treatment is decided by chance. Participants who receive semaglutide or semaglutide \"dummy\" medicine will need to take 1 injection once a week. Participants who receive liraglutide or liraglutide \"dummy\" medicine will need to take 1 injection once daily. The study medicine is injected with a thin needle in a skin fold in the stomach, thigh or upper arm. During the study participants will have talks with study staff about eating healthy food and how to be more physically active. Participants will have 16 clinic visits and 7 phone calls with the study doctor. At 4 of the clinic visits participants cannot eat and drink (water is allowed) for 8 hours before the visit. Women cannot take part if pregnant, breast-feeding or planning to become pregnant during the study period."
+  },
+  "conditionsModule": {
+   "conditions": [
+    "Overweight",
+    "Obesity"
+   ]
+  },
+  "designModule": {
+   "studyType": "INTERVENTIONAL",
+   "phases": [
+    "PHASE3"
+   ],
+   "designInfo": {
+    "allocation": "RANDOMIZED",
+    "interventionModel": "PARALLEL",
+    "primaryPurpose": "TREATMENT",
+    "maskingInfo": {
+     "masking": "QUADRUPLE",
+     "maskingDescription": "Semaglutide once weekly vs liraglutide once daily treatment will be open label, but each of the two active treatment arms will be double blinded against placebo administered at the same dosing frequency.\n\nSponsor staff involved in the clinical trial is masked according to company standard procedures.",
+     "whoMasked": [
+      "PARTICIPANT",
+      "CARE_PROVIDER",
+      "INVESTIGATOR",
+      "OUTCOMES_ASSESSOR"
+     ]
+    }
+   },
+   "enrollmentInfo": {
+    "count": 338,
+    "type": "ACTUAL"
+   }
+  },
+  "armsInterventionsModule": {
+   "armGroups": [
+    {
+     "label": "Semaglutide",
+     "type": "EXPERIMENTAL",
+     "description": "Semaglutide administered s.c. (subcutaneously, under the skin) adjunct to a reduced-calorie diet and increased physical activity",
+     "interventionNames": [
+      "Drug: Semaglutide"
+     ]
+    },
+    {
+     "label": "Placebo (semaglutide)",
+     "type": "PLACEBO_COMPARATOR",
+     "description": "Placebo (semaglutide) administered s.c. adjunct to a reduced-calorie diet and increased physical activity",
+     "interventionNames": [
+      "Drug: Placebo (semaglutide)"
+     ]
+    },
+    {
+     "label": "Liraglutide",
+     "type": "ACTIVE_COMPARATOR",
+     "description": "Liraglutide administered s.c. adjunct to a reduced-calorie diet and increased physical activity",
+     "interventionNames": [
+      "Drug: Liraglutide"
+     ]
+    },
+    {
+     "label": "Placebo (liraglutide)",
+     "type": "PLACEBO_COMPARATOR",
+     "description": "Placebo (liraglutide) administered s.c. adjunct to a reduced-calorie diet and increased physical activity",
+     "interventionNames": [
+      "Drug: Placebo (liraglutide)"
+     ]
+    }
+   ],
+   "interventions": [
+    {
+     "type": "DRUG",
+     "name": "Semaglutide",
+     "description": "Dose gradually increased to 2.4 mg administered once weekly for 68 weeks",
+     "armGroupLabels": [
+      "Semaglutide"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Placebo (semaglutide)",
+     "description": "Administered once weekly for 68 weeks",
+     "armGroupLabels": [
+      "Placebo (semaglutide)"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Liraglutide",
+     "description": "Dose gradually increased to 3.0 mg administered once daily for 68 weeks",
+     "armGroupLabels": [
+      "Liraglutide"
+     ]
+    },
+    {
+     "type": "DRUG",
+     "name": "Placebo (liraglutide)",
+     "description": "Administered once daily for 68 weeks",
+     "armGroupLabels": [
+      "Placebo (liraglutide)"
+     ]
+    }
+   ]
+  },
+  "outcomesModule": {
+   "primaryOutcomes": [
+    {
+     "measure": "Change From Baseline (Week 0) to Week 68 in Body Weight (%) (Semaglutide 2.4 mg Versus Liraglutide 3.0 mg)",
+     "description": "Change from baseline (week 0) to week 68 in body weight (%) is presented. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "Baseline (week 0), week 68"
+    }
+   ],
+   "secondaryOutcomes": [
+    {
+     "measure": "Number of Participants Who From Baseline (Week 0) to Week 68 Achieved Body Weight Reduction Greater Than or Equal to (>=) 10% (Yes/no)",
+     "description": "Number of participants who achieved \\>= 10% weight reduction from baseline (week 0) to week 68 is presented. In the reported data, 'Yes' infers the number of participants who have achieved \\>= 10% weight reduction, whereas 'No' infers the number of participants who did not achieve \\>= 10% weight reduction. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "From baseline (week 0) to week 68"
+    },
+    {
+     "measure": "Number of Participants Who From Baseline (Week 0) to Week 68 Achieved Body Weight Reduction >=15% (Yes/no)",
+     "description": "Number of participants who achieved \\>= 15% weight reduction from baseline (week 0) to week 68 is presented. In the reported data, 'Yes' infers the number of participants who have achieved \\>= 15% weight reduction, whereas 'No' infers the number of participants who did not achieve \\>= 15% weight reduction. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "From baseline (week 0) to week 68"
+    },
+    {
+     "measure": "Number of Participants Who From Baseline (Week 0) to Week 68 Achieved Body Weight Reduction >=20% (Yes/no)",
+     "description": "Number of participants who achieved \\>= 20% weight reduction from baseline (week 0) to week 68 is presented. In the reported data, 'Yes' infers the number of participants who have achieved \\>= 20% weight reduction, whereas 'No' infers the number of participants who did not achieve \\>= 20% weight reduction. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "From baseline (week 0) to week 68"
+    },
+    {
+     "measure": "Change From Baseline (Week 0) to Week 68 in Waist Circumference",
+     "description": "Change from baseline (week 0) to week 68 in waist circumference is presented. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "Baseline (week 0), week 68"
+    },
+    {
+     "measure": "Change From Baseline (Week 0) to Week 68 in Body Weight (Kilograms (kg))",
+     "description": "Change from baseline (week 0) to week 68 in body weight is presented. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "Baseline (week 0), week 68"
+    },
+    {
+     "measure": "Change From Baseline (Week 0) to Week 68 in Body Weight (%) (Semaglutide 2.4 mg Versus Pooled Placebo and Liraglutide 3.0 mg Versus Pooled Placebo)",
+     "description": "Change from baseline (week 0) to week 68 in body weight (%) is presented. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "Baseline (week 0), week 68"
+    },
+    {
+     "measure": "Change From Baseline (Week 0) to Week 68 in Systolic Blood Pressure",
+     "description": "Change from baseline (week 0) to week 68 in systolic blood pressure is presented. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "Baseline (week 0), week 68"
+    },
+    {
+     "measure": "Change From Baseline (Week 0) to Week 68 in Diastolic Blood Pressure",
+     "description": "Change from baseline (week 0) to week 68 in diastolic blood pressure is presented. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "Baseline (week 0), week 68"
+    },
+    {
+     "measure": "Change From Baseline (Week 0) to Week 68 in Lipids: Total Cholesterol (Milligram Per Deciliter (mg/dL)) (Ratio to Baseline)",
+     "description": "Change from baseline (week 0) to week 68 in total cholesterol (measured in mg/dL) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "Baseline (week 0), week 68"
+    },
+    {
+     "measure": "Change From Baseline (Week 0) to Week 68 in Lipids: Total Cholesterol (Millimoles Per Liter (mmol/L)) (Ratio to Baseline)",
+     "description": "Change from baseline (week 0) to week 68 in total cholesterol (measured in mmol/L) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "Baseline (week 0), week 68"
+    },
+    {
+     "measure": "Change From Baseline (Week 0) to Week 68 in Lipids: High Density Lipoprotein (HDL) Cholesterol (mg/dL) (Ratio to Baseline)",
+     "description": "Change from baseline (week 0) to week 68 in HDL cholesterol (measured in mg/dL) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "Baseline (week 0), week 68"
+    },
+    {
+     "measure": "Change From Baseline (Week 0) to Week 68 in Lipids: High Density Lipoprotein (HDL) Cholesterol (mmol/L) (Ratio to Baseline)",
+     "description": "Change from baseline (week 0) to week 68 in HDL cholesterol (measured in mmol/L) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "Baseline (week 0), week 68"
+    },
+    {
+     "measure": "Change From Baseline (Week 0) to Week 68 in Lipids: Low Density Lipoprotein (LDL) Cholesterol (mg/dL) (Ratio to Baseline)",
+     "description": "Change from baseline (week 0) to week 68 in LDL cholesterol (measured in mg/dL) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "Baseline (week 0), week 68"
+    },
+    {
+     "measure": "Change From Baseline (Week 0) to Week 68 in Lipids: Low Density Lipoprotein (LDL) Cholesterol (mmol/L) (Ratio to Baseline)",
+     "description": "Change from baseline (week 0) to week 68 in LDL cholesterol (measured in mmol/L) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "Baseline (week 0), week 68"
+    },
+    {
+     "measure": "Change From Baseline (Week 0) to Week 68 in Lipids: Very Low Density Lipoprotein (VLDL) Cholesterol (mg/dL) (Ratio to Baseline)",
+     "description": "Change from baseline (week 0) to week 68 in VLDL cholesterol (measured in mg/dL) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "Baseline (week 0), week 68"
+    },
+    {
+     "measure": "Change From Baseline (Week 0) to Week 68 in Lipids: Very Low Density Lipoprotein (VLDL) Cholesterol (mmol/L) (Ratio to Baseline)",
+     "description": "Change from baseline (week 0) to week 68 in VLDL cholesterol (measured in mmol/L) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "Baseline (week 0), week 68"
+    },
+    {
+     "measure": "Change From Baseline (Week 0) to Week 68 in Lipids: Free Fatty Acids (FFA) (mg/dL) (Ratio to Baseline)",
+     "description": "Change from baseline (week 0) to week 68 in FFA (measured in mg/dL) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "Baseline (week 0), week 68"
+    },
+    {
+     "measure": "Change From Baseline (Week 0) to Week 68 in Lipids: Free Fatty Acids (FFA) (mmol/L) (Ratio to Baseline)",
+     "description": "Change from baseline (week 0) to week 68 in FFA (measured in mmol/L) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "Baseline (week 0), week 68"
+    },
+    {
+     "measure": "Change From Baseline (Week 0) to Week 68 in Lipids: Triglycerides (mg/dL) (Ratio to Baseline)",
+     "description": "Change from baseline (week 0) to week 68 in triglycerides (measured in mg/dL) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "Baseline (week 0), week 68"
+    },
+    {
+     "measure": "Change From Baseline (Week 0) to Week 68 in Lipids: Triglycerides (mmol/L) (Ratio to Baseline)",
+     "description": "Change from baseline (week 0) to week 68 in triglycerides (measured in mmol/L) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "Baseline (week 0), week 68"
+    },
+    {
+     "measure": "Change From Baseline (Week 0) to Week 68 in High-sensitivity C-reactive Protein (Hs-CRP): Ratio to Baseline",
+     "description": "Change from baseline (week 0) to week 68 in hs-CRP (measured in mg/L) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "Baseline (week 0), week 68"
+    },
+    {
+     "measure": "Change From Baseline (Week 0) to Week 68 in Glycated Haemoglobin (HbA1c) (%)",
+     "description": "Change from baseline (week 0) to week 68 in HbA1c (%) is presented. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "Baseline (week 0), week 68"
+    },
+    {
+     "measure": "Change From Baseline (Week 0) to Week 68 in Glycated Haemoglobin (HbA1c) (Millimoles Per Mole (mmol/Mol))",
+     "description": "Change from baseline (week 0) to week 68 in HbA1c is presented. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "Baseline (week 0), week 68"
+    },
+    {
+     "measure": "Change From Baseline (Week 0) to Week 68 in Fasting Plasma Glucose (mg/dL)",
+     "description": "Change from baseline (week 0) to week 68 in fasting plasma glucose is presented. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "Baseline (week 0), week 68"
+    },
+    {
+     "measure": "Change From Baseline (Week 0) to Week 68 in Fasting Plasma Glucose (mmol/L)",
+     "description": "Change from baseline (week 0) to week 68 in fasting plasma glucose is presented. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "Baseline (week 0), week 68"
+    },
+    {
+     "measure": "Change From Baseline (Week 0) to Week 68 in Fasting Serum Insulin (Milli-international Units Per Liter (mIU/L)): Ratio to Baseline",
+     "description": "Change from baseline (week 0) to week 68 in fasting serum insulin (measured in mIU/L) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "Baseline (week 0), week 68"
+    },
+    {
+     "measure": "Change From Baseline (Week 0) to Week 68 in Fasting Serum Insulin (Picomoles Per Liter (Pmol/L)): Ratio to Baseline",
+     "description": "Change from baseline (week 0) to week 68 in fasting serum insulin (measured in pmol/L) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "Baseline (week 0), week 68"
+    },
+    {
+     "measure": "Number of Participants at Baseline (Week 0) and Week 68 in Glycaemic Category (Normo-glycaemia, Pre-diabetes, Type 2 Diabetes (T2D))",
+     "description": "Number of participants in glycaemic categories, \"normo-glycaemia, pre-diabetes and type 2 diabetes\" at baseline (week 0) and 68 are presented. These categories were set as per the following criteria: 1) Normo-glycaemia: fasting plasma glucose (FPG) less than (\\<) 5.6 mmol/L (\\<100 mg/dL) and/or glycated haemoglobin (HbA1c) \\<5.7%; 2) Pre-diabetes: FPG 5.6 - 6.9 mmol/L (both inclusive), FPG 100 - 125 mg/dL (both inclusive) or HbA1c 5.7 - 6.4% (both inclusive); 3) Type 2 diabetes: FPG greater than or equal to (\\>=) 7.0 mmol/L (\\>=126 mg/dL) and/or HbA1c \\>=6.5%. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "timeFrame": "Baseline (week 0), week 68"
+    },
+    {
+     "measure": "Number of Participants Who From Baseline (Week 0) to Week 68 Permanently Discontinued Randomized Trial Product",
+     "description": "Number of participants who from baseline (week 0) to week 68 permanently discontinued randomized trial product are presented.",
+     "timeFrame": "From baseline (week 0) to week 68"
+    },
+    {
+     "measure": "Number of Treatment Emergent Adverse Events (TEAEs) From Baseline (Week 0) to Week 75",
+     "description": "An adverse event (AE) was any untoward medical occurrence in a clinical trial participant that was temporally associated with the use of a medicinal product, whether or not considered related to the medicinal product. All AEs mentioned here are TEAEs defined as AEs, with the onset of the event occurred in the on-treatment period. A time-point was considered on treatment if any dose of trial product has been administrated within the prior 49 days.",
+     "timeFrame": "From baseline (week 0) to week 75"
+    },
+    {
+     "measure": "Number of Serious Adverse Events (SAEs) From Baseline (Week 0) to Week 75",
+     "description": "An AE was any untoward medical occurrence in a clinical trial participant that was temporally associated with the use of a medicinal product, whether or not considered related to the medicinal product. An SAE was defined as an AE that results in death, or is life-threatening, or requires inpatient hospitalization or causes prolongation of existing hospitalization, results in persistent or significant disability/incapacity, or is a congenital anomaly/birth defect. SAEs occurred based on the on-treatment period is presented. A time-point was considered on treatment if any dose of trial product has been administrated within the prior 49 days.",
+     "timeFrame": "From baseline (week 0) to week 75"
+    }
+   ]
+  },
+  "eligibilityModule": {
+   "eligibilityCriteria": "Inclusion Criteria:\n\n* Male or female, age 18 years or older at the time of signing informed consent\n* Body mass index (BMI) equal to or above 30.0 kg/m\\^2 or equal to or above 27.0 kg/m\\^2 with the presence of at least one of the following weight-related comorbidities (treated or untreated): hypertension, dyslipidaemia, obstructive sleep apnoea or cardiovascular disease\n* History of at least one self-reported unsuccessful dietary effort to lose body weight\n\nExclusion Criteria:\n\n* HbA1c equal to or above 48 mmol/mol (6.5%) as measured by the central laboratory at screening\n* History of type 1 or type 2 diabetes mellitus\n* A self-reported change in body weight of more than 5 kg (11 lbs) within 90 days before screening irrespective of medical records",
+   "healthyVolunteers": false,
+   "sex": "ALL",
+   "minimumAge": "18 Years",
+   "stdAges": [
+    "ADULT",
+    "OLDER_ADULT"
+   ]
+  },
+  "contactsLocationsModule": {
+   "overallOfficials": [
+    {
+     "name": "Clinical Reporting Anchor and Disclosure (1452)",
+     "affiliation": "Novo Nordisk A/S",
+     "role": "STUDY_DIRECTOR"
+    }
+   ],
+   "locations": [
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Birmingham",
+     "state": "Alabama",
+     "zip": "35294",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.52066,
+      "lon": -86.80249
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Fullerton",
+     "state": "California",
+     "zip": "92835",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.87029,
+      "lon": -117.92534
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Huntington Beach",
+     "state": "California",
+     "zip": "92648",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 33.6603,
+      "lon": -117.99923
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Jacksonville",
+     "state": "Florida",
+     "zip": "32205",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.33218,
+      "lon": -81.65565
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Plantation",
+     "state": "Florida",
+     "zip": "33324",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 26.13421,
+      "lon": -80.23184
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Honolulu",
+     "state": "Hawaii",
+     "zip": "96814",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 21.30694,
+      "lon": -157.85833
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Evanston",
+     "state": "Illinois",
+     "zip": "60201-2477",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.04114,
+      "lon": -87.69006
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Indianapolis",
+     "state": "Indiana",
+     "zip": "46260",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.76838,
+      "lon": -86.15804
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Baton Rouge",
+     "state": "Louisiana",
+     "zip": "70808",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 30.44332,
+      "lon": -91.18747
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Albany",
+     "state": "New York",
+     "zip": "12203",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 42.65258,
+      "lon": -73.75623
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Wilmington",
+     "state": "North Carolina",
+     "zip": "28401",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 34.23556,
+      "lon": -77.94604
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Philadelphia",
+     "state": "Pennsylvania",
+     "zip": "19104-3317",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.95238,
+      "lon": -75.16362
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Charleston",
+     "state": "South Carolina",
+     "zip": "29425",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.77632,
+      "lon": -79.93275
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Dallas",
+     "state": "Texas",
+     "zip": "75226",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.78306,
+      "lon": -96.80667
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Dallas",
+     "state": "Texas",
+     "zip": "75230",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.78306,
+      "lon": -96.80667
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Rockwall",
+     "state": "Texas",
+     "zip": "75032",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 32.93123,
+      "lon": -96.45971
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Arlington",
+     "state": "Virginia",
+     "zip": "22206",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 38.88101,
+      "lon": -77.10428
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Winchester",
+     "state": "Virginia",
+     "zip": "22601-3834",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 39.18566,
+      "lon": -78.16333
+     }
+    },
+    {
+     "facility": "Novo Nordisk Investigational Site",
+     "city": "Olympia",
+     "state": "Washington",
+     "zip": "98502",
+     "country": "United States",
+     "geoPoint": {
+      "lat": 47.04491,
+      "lon": -122.90169
+     }
+    }
+   ]
+  },
+  "referencesModule": {
+   "references": [
+    {
+     "pmid": "34775881",
+     "type": "RESULT",
+     "citation": "Wharton S, Davies M, Dicker D, Lingvay I, Mosenzon O, Rubino DM, Pedersen SD. Managing the gastrointestinal side effects of GLP-1 receptor agonists in obesity: recommendations for clinical practice. Postgrad Med. 2022 Jan;134(1):14-19. doi: 10.1080/00325481.2021.2002616. Epub 2021 Nov 29."
+    },
+    {
+     "pmid": "35015037",
+     "type": "RESULT",
+     "citation": "Rubino DM, Greenway FL, Khalid U, O'Neil PM, Rosenstock J, Sorrig R, Wadden TA, Wizert A, Garvey WT; STEP 8 Investigators. Effect of Weekly Subcutaneous Semaglutide vs Daily Liraglutide on Body Weight in Adults With Overweight or Obesity Without Diabetes: The STEP 8 Randomized Clinical Trial. JAMA. 2022 Jan 11;327(2):138-150. doi: 10.1001/jama.2021.23619."
+    },
+    {
+     "pmid": "35791625",
+     "type": "DERIVED",
+     "citation": "Snitker S, Egebjerg C, Frederiksen M, Sparre T. Ease-of-use and acceptability of the novel semaglutide 2.4 mg single-dose pen-injector in people with overweight or obesity in the STEP 8 phase III trial. Diabetes Obes Metab. 2022 Nov;24(11):2273-2276. doi: 10.1111/dom.14809. Epub 2022 Aug 7. No abstract available."
+    }
+   ]
+  },
+  "ipdSharingStatementModule": {
+   "ipdSharing": "YES",
+   "description": "According to the Novo Nordisk disclosure commitment on novonordisk-trials.com",
+   "url": "http://novonordisk-trials.com"
+  }
+ },
+ "resultsSection": {
+  "participantFlowModule": {
+   "preAssignmentDetails": "Total 338 adults with obesity (BMI greater than or equal to (\\>=30.0) kilograms per square meter (kg/m\\^2)) or overweight (BMI \\>= 27.0 kg/m\\^2) and at least one weight-related comorbidity were randomized in a 3:1:3:1 manner to receive treatment with either semaglutide subcutaneously (s.c.) 2.4 milligram (mg) once weekly or semaglutide placebo once weekly or liraglutide s.c. 3.0 mg once daily or liraglutide placebo once daily as an adjunct to a reduced-calorie diet and increased physical activity.",
+   "recruitmentDetails": "The trial was conducted at 19 sites in the United States (US).",
+   "groups": [
+    {
+     "id": "FG000",
+     "title": "Semaglutide 2.4 mg",
+     "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+    },
+    {
+     "id": "FG001",
+     "title": "Liraglutide 3.0 mg",
+     "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+    },
+    {
+     "id": "FG002",
+     "title": "Pooled Placebo",
+     "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+    }
+   ],
+   "periods": [
+    {
+     "title": "Overall Study",
+     "milestones": [
+      {
+       "type": "STARTED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "126"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "127"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "85"
+        }
+       ]
+      },
+      {
+       "type": "Full Analysis Set",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "126"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "127"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "85"
+        }
+       ]
+      },
+      {
+       "type": "Safety Analysis Set",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "126"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "127"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "85"
+        }
+       ]
+      },
+      {
+       "type": "COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "120"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "118"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "81"
+        }
+       ]
+      },
+      {
+       "type": "NOT COMPLETED",
+       "achievements": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "6"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "9"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "4"
+        }
+       ]
+      }
+     ],
+     "dropWithdraws": [
+      {
+       "type": "Withdrawal by Subject",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "2"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "4"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "1"
+        }
+       ]
+      },
+      {
+       "type": "Lost to Follow-up",
+       "reasons": [
+        {
+         "groupId": "FG000",
+         "numSubjects": "4"
+        },
+        {
+         "groupId": "FG001",
+         "numSubjects": "5"
+        },
+        {
+         "groupId": "FG002",
+         "numSubjects": "3"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "baselineCharacteristicsModule": {
+   "populationDescription": "The full analysis set (FAS) included all randomized participants.",
+   "groups": [
+    {
+     "id": "BG000",
+     "title": "Semaglutide 2.4 mg",
+     "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+    },
+    {
+     "id": "BG001",
+     "title": "Liraglutide 3.0 mg",
+     "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+    },
+    {
+     "id": "BG002",
+     "title": "Pooled Placebo",
+     "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+    },
+    {
+     "id": "BG003",
+     "title": "Total",
+     "description": "Total of all reporting groups"
+    }
+   ],
+   "denoms": [
+    {
+     "units": "Participants",
+     "counts": [
+      {
+       "groupId": "BG000",
+       "value": "126"
+      },
+      {
+       "groupId": "BG001",
+       "value": "127"
+      },
+      {
+       "groupId": "BG002",
+       "value": "85"
+      },
+      {
+       "groupId": "BG003",
+       "value": "338"
+      }
+     ]
+    }
+   ],
+   "measures": [
+    {
+     "title": "Age, Continuous",
+     "paramType": "MEAN",
+     "dispersionType": "STANDARD_DEVIATION",
+     "unitOfMeasure": "Years",
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "48",
+           "spread": "14"
+          },
+          {
+           "groupId": "BG001",
+           "value": "49",
+           "spread": "13"
+          },
+          {
+           "groupId": "BG002",
+           "value": "51",
+           "spread": "12"
+          },
+          {
+           "groupId": "BG003",
+           "value": "49",
+           "spread": "13"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sex: Female, Male",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Female",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "102"
+          },
+          {
+           "groupId": "BG001",
+           "value": "97"
+          },
+          {
+           "groupId": "BG002",
+           "value": "66"
+          },
+          {
+           "groupId": "BG003",
+           "value": "265"
+          }
+         ]
+        },
+        {
+         "title": "Male",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "24"
+          },
+          {
+           "groupId": "BG001",
+           "value": "30"
+          },
+          {
+           "groupId": "BG002",
+           "value": "19"
+          },
+          {
+           "groupId": "BG003",
+           "value": "73"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Ethnicity (NIH/OMB)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "categories": [
+        {
+         "title": "Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "15"
+          },
+          {
+           "groupId": "BG001",
+           "value": "17"
+          },
+          {
+           "groupId": "BG002",
+           "value": "7"
+          },
+          {
+           "groupId": "BG003",
+           "value": "39"
+          }
+         ]
+        },
+        {
+         "title": "Not Hispanic or Latino",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "111"
+          },
+          {
+           "groupId": "BG001",
+           "value": "110"
+          },
+          {
+           "groupId": "BG002",
+           "value": "78"
+          },
+          {
+           "groupId": "BG003",
+           "value": "299"
+          }
+         ]
+        },
+        {
+         "title": "Unknown or Not Reported",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "0"
+          },
+          {
+           "groupId": "BG001",
+           "value": "0"
+          },
+          {
+           "groupId": "BG002",
+           "value": "0"
+          },
+          {
+           "groupId": "BG003",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Race/Ethnicity, Customized",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "classes": [
+      {
+       "title": "Race",
+       "categories": [
+        {
+         "title": "White",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "94"
+          },
+          {
+           "groupId": "BG001",
+           "value": "95"
+          },
+          {
+           "groupId": "BG002",
+           "value": "60"
+          },
+          {
+           "groupId": "BG003",
+           "value": "249"
+          }
+         ]
+        },
+        {
+         "title": "Black or African American",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "25"
+          },
+          {
+           "groupId": "BG001",
+           "value": "20"
+          },
+          {
+           "groupId": "BG002",
+           "value": "19"
+          },
+          {
+           "groupId": "BG003",
+           "value": "64"
+          }
+         ]
+        },
+        {
+         "title": "Asian",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "4"
+          },
+          {
+           "groupId": "BG001",
+           "value": "6"
+          },
+          {
+           "groupId": "BG002",
+           "value": "3"
+          },
+          {
+           "groupId": "BG003",
+           "value": "13"
+          }
+         ]
+        },
+        {
+         "title": "Other",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "2"
+          },
+          {
+           "groupId": "BG001",
+           "value": "3"
+          },
+          {
+           "groupId": "BG002",
+           "value": "2"
+          },
+          {
+           "groupId": "BG003",
+           "value": "7"
+          }
+         ]
+        },
+        {
+         "title": "Native Hawaiian or Other Pacific Islander",
+         "measurements": [
+          {
+           "groupId": "BG000",
+           "value": "1"
+          },
+          {
+           "groupId": "BG001",
+           "value": "3"
+          },
+          {
+           "groupId": "BG002",
+           "value": "1"
+          },
+          {
+           "groupId": "BG003",
+           "value": "5"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Change From Baseline (Week 0) to Week 68 in Body Weight (%) (Semaglutide 2.4 mg Versus Liraglutide 3.0 mg)",
+     "description": "Change from baseline (week 0) to week 68 in body weight (%) is presented. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "The full analysis set (FAS) included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure. It was planned to report data only for arms 'semaglutide 2.4 mg and liraglutide 3.0 mg' for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "Percentage of body weight",
+     "timeFrame": "Baseline (week 0), week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "117"
+        },
+        {
+         "groupId": "OG001",
+         "value": "117"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-16.4",
+           "spread": "10.5"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-6.4",
+           "spread": "7.7"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "groupIds": [
+        "OG000",
+        "OG001"
+       ],
+       "nonInferiorityType": "SUPERIORITY",
+       "nonInferiorityComment": "Responses were analysed using an analysis of covariance model with randomized treatment as factor and baseline body weight as covariate.",
+       "pValue": "<0.0001",
+       "statisticalMethod": "ANCOVA",
+       "paramType": "Treatment difference",
+       "paramValue": "-9.38",
+       "ciPctValue": "95",
+       "ciNumSides": "TWO_SIDED",
+       "ciLowerLimit": "-11.97",
+       "ciUpperLimit": "-6.80"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants Who From Baseline (Week 0) to Week 68 Achieved Body Weight Reduction Greater Than or Equal to (>=) 10% (Yes/no)",
+     "description": "Number of participants who achieved \\>= 10% weight reduction from baseline (week 0) to week 68 is presented. In the reported data, 'Yes' infers the number of participants who have achieved \\>= 10% weight reduction, whereas 'No' infers the number of participants who did not achieve \\>= 10% weight reduction. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "From baseline (week 0) to week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "117"
+        },
+        {
+         "groupId": "OG001",
+         "value": "117"
+        },
+        {
+         "groupId": "OG002",
+         "value": "78"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Yes",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "83"
+          },
+          {
+           "groupId": "OG001",
+           "value": "30"
+          },
+          {
+           "groupId": "OG002",
+           "value": "12"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "No",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "34"
+          },
+          {
+           "groupId": "OG001",
+           "value": "87"
+          },
+          {
+           "groupId": "OG002",
+           "value": "66"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants Who From Baseline (Week 0) to Week 68 Achieved Body Weight Reduction >=15% (Yes/no)",
+     "description": "Number of participants who achieved \\>= 15% weight reduction from baseline (week 0) to week 68 is presented. In the reported data, 'Yes' infers the number of participants who have achieved \\>= 15% weight reduction, whereas 'No' infers the number of participants who did not achieve \\>= 15% weight reduction. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "From baseline (week 0) to week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "117"
+        },
+        {
+         "groupId": "OG001",
+         "value": "117"
+        },
+        {
+         "groupId": "OG002",
+         "value": "78"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Yes",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "65"
+          },
+          {
+           "groupId": "OG001",
+           "value": "14"
+          },
+          {
+           "groupId": "OG002",
+           "value": "5"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "No",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "52"
+          },
+          {
+           "groupId": "OG001",
+           "value": "103"
+          },
+          {
+           "groupId": "OG002",
+           "value": "73"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants Who From Baseline (Week 0) to Week 68 Achieved Body Weight Reduction >=20% (Yes/no)",
+     "description": "Number of participants who achieved \\>= 20% weight reduction from baseline (week 0) to week 68 is presented. In the reported data, 'Yes' infers the number of participants who have achieved \\>= 20% weight reduction, whereas 'No' infers the number of participants who did not achieve \\>= 20% weight reduction. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "From baseline (week 0) to week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "117"
+        },
+        {
+         "groupId": "OG001",
+         "value": "117"
+        },
+        {
+         "groupId": "OG002",
+         "value": "78"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Yes",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "45"
+          },
+          {
+           "groupId": "OG001",
+           "value": "7"
+          },
+          {
+           "groupId": "OG002",
+           "value": "2"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "No",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "72"
+          },
+          {
+           "groupId": "OG001",
+           "value": "110"
+          },
+          {
+           "groupId": "OG002",
+           "value": "76"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline (Week 0) to Week 68 in Waist Circumference",
+     "description": "Change from baseline (week 0) to week 68 in waist circumference is presented. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "centimeters (cm)",
+     "timeFrame": "Baseline (week 0), week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "114"
+        },
+        {
+         "groupId": "OG001",
+         "value": "113"
+        },
+        {
+         "groupId": "OG002",
+         "value": "76"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-13.6",
+           "spread": "10.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-6.8",
+           "spread": "8.4"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-2.0",
+           "spread": "7.2"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline (Week 0) to Week 68 in Body Weight (Kilograms (kg))",
+     "description": "Change from baseline (week 0) to week 68 in body weight is presented. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "kilograms",
+     "timeFrame": "Baseline (week 0), week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "117"
+        },
+        {
+         "groupId": "OG001",
+         "value": "117"
+        },
+        {
+         "groupId": "OG002",
+         "value": "78"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-15.8",
+           "spread": "10.2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-6.8",
+           "spread": "9.5"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-1.4",
+           "spread": "9.6"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline (Week 0) to Week 68 in Body Weight (%) (Semaglutide 2.4 mg Versus Pooled Placebo and Liraglutide 3.0 mg Versus Pooled Placebo)",
+     "description": "Change from baseline (week 0) to week 68 in body weight (%) is presented. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "The full analysis set (FAS) included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "Percentage of body weight",
+     "timeFrame": "Baseline (week 0), week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "117"
+        },
+        {
+         "groupId": "OG001",
+         "value": "117"
+        },
+        {
+         "groupId": "OG002",
+         "value": "78"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-16.4",
+           "spread": "10.5"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-6.4",
+           "spread": "7.7"
+          },
+          {
+           "groupId": "OG002",
+           "value": "-1.6",
+           "spread": "8.6"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline (Week 0) to Week 68 in Systolic Blood Pressure",
+     "description": "Change from baseline (week 0) to week 68 in systolic blood pressure is presented. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "millimeters of mercury (mmHg)",
+     "timeFrame": "Baseline (week 0), week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "114"
+        },
+        {
+         "groupId": "OG001",
+         "value": "112"
+        },
+        {
+         "groupId": "OG002",
+         "value": "77"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-7",
+           "spread": "14"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-4",
+           "spread": "15"
+          },
+          {
+           "groupId": "OG002",
+           "value": "5",
+           "spread": "14"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline (Week 0) to Week 68 in Diastolic Blood Pressure",
+     "description": "Change from baseline (week 0) to week 68 in diastolic blood pressure is presented. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "mmHg",
+     "timeFrame": "Baseline (week 0), week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "114"
+        },
+        {
+         "groupId": "OG001",
+         "value": "112"
+        },
+        {
+         "groupId": "OG002",
+         "value": "77"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-5",
+           "spread": "9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-1",
+           "spread": "11"
+          },
+          {
+           "groupId": "OG002",
+           "value": "1",
+           "spread": "9"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline (Week 0) to Week 68 in Lipids: Total Cholesterol (Milligram Per Deciliter (mg/dL)) (Ratio to Baseline)",
+     "description": "Change from baseline (week 0) to week 68 in total cholesterol (measured in mg/dL) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Geometric Coefficient of Variation",
+     "unitOfMeasure": "Ratio of total cholesterol",
+     "timeFrame": "Baseline (week 0), week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "112"
+        },
+        {
+         "groupId": "OG001",
+         "value": "106"
+        },
+        {
+         "groupId": "OG002",
+         "value": "74"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.92",
+           "spread": "12.9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.00",
+           "spread": "15.0"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.99",
+           "spread": "17.6"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline (Week 0) to Week 68 in Lipids: Total Cholesterol (Millimoles Per Liter (mmol/L)) (Ratio to Baseline)",
+     "description": "Change from baseline (week 0) to week 68 in total cholesterol (measured in mmol/L) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Geometric Coefficient of Variation",
+     "unitOfMeasure": "Ratio of total cholesterol",
+     "timeFrame": "Baseline (week 0), week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "112"
+        },
+        {
+         "groupId": "OG001",
+         "value": "106"
+        },
+        {
+         "groupId": "OG002",
+         "value": "76"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.92",
+           "spread": "12.9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.00",
+           "spread": "15.0"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.99",
+           "spread": "17.6"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline (Week 0) to Week 68 in Lipids: High Density Lipoprotein (HDL) Cholesterol (mg/dL) (Ratio to Baseline)",
+     "description": "Change from baseline (week 0) to week 68 in HDL cholesterol (measured in mg/dL) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Geometric Coefficient of Variation",
+     "unitOfMeasure": "Ratio of HDL cholesterol",
+     "timeFrame": "Baseline (week 0), week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "111"
+        },
+        {
+         "groupId": "OG001",
+         "value": "106"
+        },
+        {
+         "groupId": "OG002",
+         "value": "73"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.99",
+           "spread": "14.7"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.02",
+           "spread": "14.4"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.99",
+           "spread": "15.4"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline (Week 0) to Week 68 in Lipids: High Density Lipoprotein (HDL) Cholesterol (mmol/L) (Ratio to Baseline)",
+     "description": "Change from baseline (week 0) to week 68 in HDL cholesterol (measured in mmol/L) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Geometric Coefficient of Variation",
+     "unitOfMeasure": "Ratio of HDL cholesterol",
+     "timeFrame": "Baseline (week 0), week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "111"
+        },
+        {
+         "groupId": "OG001",
+         "value": "106"
+        },
+        {
+         "groupId": "OG002",
+         "value": "73"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.99",
+           "spread": "14.7"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.02",
+           "spread": "14.4"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.99",
+           "spread": "15.4"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline (Week 0) to Week 68 in Lipids: Low Density Lipoprotein (LDL) Cholesterol (mg/dL) (Ratio to Baseline)",
+     "description": "Change from baseline (week 0) to week 68 in LDL cholesterol (measured in mg/dL) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Geometric Coefficient of Variation",
+     "unitOfMeasure": "Ratio of LDL cholesterol",
+     "timeFrame": "Baseline (week 0), week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "111"
+        },
+        {
+         "groupId": "OG001",
+         "value": "106"
+        },
+        {
+         "groupId": "OG002",
+         "value": "73"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.93",
+           "spread": "19.7"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.01",
+           "spread": "23.4"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.99",
+           "spread": "26.3"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline (Week 0) to Week 68 in Lipids: Low Density Lipoprotein (LDL) Cholesterol (mmol/L) (Ratio to Baseline)",
+     "description": "Change from baseline (week 0) to week 68 in LDL cholesterol (measured in mmol/L) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Geometric Coefficient of Variation",
+     "unitOfMeasure": "Ratio of LDL cholesterol",
+     "timeFrame": "Baseline (week 0), week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "111"
+        },
+        {
+         "groupId": "OG001",
+         "value": "106"
+        },
+        {
+         "groupId": "OG002",
+         "value": "73"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.93",
+           "spread": "19.7"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.01",
+           "spread": "23.4"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.99",
+           "spread": "26.3"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline (Week 0) to Week 68 in Lipids: Very Low Density Lipoprotein (VLDL) Cholesterol (mg/dL) (Ratio to Baseline)",
+     "description": "Change from baseline (week 0) to week 68 in VLDL cholesterol (measured in mg/dL) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Geometric Coefficient of Variation",
+     "unitOfMeasure": "Ratio of VLDL cholesterol",
+     "timeFrame": "Baseline (week 0), week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "111"
+        },
+        {
+         "groupId": "OG001",
+         "value": "106"
+        },
+        {
+         "groupId": "OG002",
+         "value": "73"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.79",
+           "spread": "33.1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.89",
+           "spread": "36.9"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.97",
+           "spread": "34.7"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline (Week 0) to Week 68 in Lipids: Very Low Density Lipoprotein (VLDL) Cholesterol (mmol/L) (Ratio to Baseline)",
+     "description": "Change from baseline (week 0) to week 68 in VLDL cholesterol (measured in mmol/L) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Geometric Coefficient of Variation",
+     "unitOfMeasure": "Ratio of VLDL cholesterol",
+     "timeFrame": "Baseline (week 0), week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "111"
+        },
+        {
+         "groupId": "OG001",
+         "value": "106"
+        },
+        {
+         "groupId": "OG002",
+         "value": "73"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.79",
+           "spread": "33.1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.89",
+           "spread": "36.9"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.97",
+           "spread": "34.7"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline (Week 0) to Week 68 in Lipids: Free Fatty Acids (FFA) (mg/dL) (Ratio to Baseline)",
+     "description": "Change from baseline (week 0) to week 68 in FFA (measured in mg/dL) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Geometric Coefficient of Variation",
+     "unitOfMeasure": "Ratio of FFA",
+     "timeFrame": "Baseline (week 0), week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "107"
+        },
+        {
+         "groupId": "OG001",
+         "value": "107"
+        },
+        {
+         "groupId": "OG002",
+         "value": "72"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.90",
+           "spread": "81.5"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.87",
+           "spread": "77.7"
+          },
+          {
+           "groupId": "OG002",
+           "value": "1.10",
+           "spread": "77.2"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline (Week 0) to Week 68 in Lipids: Free Fatty Acids (FFA) (mmol/L) (Ratio to Baseline)",
+     "description": "Change from baseline (week 0) to week 68 in FFA (measured in mmol/L) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Geometric Coefficient of Variation",
+     "unitOfMeasure": "Ratio of FFA",
+     "timeFrame": "Baseline (week 0), week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "107"
+        },
+        {
+         "groupId": "OG001",
+         "value": "107"
+        },
+        {
+         "groupId": "OG002",
+         "value": "72"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.90",
+           "spread": "81.5"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.87",
+           "spread": "77.7"
+          },
+          {
+           "groupId": "OG002",
+           "value": "1.10",
+           "spread": "77.2"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline (Week 0) to Week 68 in Lipids: Triglycerides (mg/dL) (Ratio to Baseline)",
+     "description": "Change from baseline (week 0) to week 68 in triglycerides (measured in mg/dL) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Geometric Coefficient of Variation",
+     "unitOfMeasure": "Ratio of triglycerides",
+     "timeFrame": "Baseline (week 0), week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "111"
+        },
+        {
+         "groupId": "OG001",
+         "value": "106"
+        },
+        {
+         "groupId": "OG002",
+         "value": "73"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.80",
+           "spread": "33.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.89",
+           "spread": "36.7"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.98",
+           "spread": "35.7"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline (Week 0) to Week 68 in Lipids: Triglycerides (mmol/L) (Ratio to Baseline)",
+     "description": "Change from baseline (week 0) to week 68 in triglycerides (measured in mmol/L) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Geometric Coefficient of Variation",
+     "unitOfMeasure": "Ratio of triglycerides",
+     "timeFrame": "Baseline (week 0), week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "111"
+        },
+        {
+         "groupId": "OG001",
+         "value": "106"
+        },
+        {
+         "groupId": "OG002",
+         "value": "73"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.80",
+           "spread": "33.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.89",
+           "spread": "36.7"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.98",
+           "spread": "35.7"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline (Week 0) to Week 68 in High-sensitivity C-reactive Protein (Hs-CRP): Ratio to Baseline",
+     "description": "Change from baseline (week 0) to week 68 in hs-CRP (measured in mg/L) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Geometric Coefficient of Variation",
+     "unitOfMeasure": "Ratio of hs-CRP",
+     "timeFrame": "Baseline (week 0), week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "112"
+        },
+        {
+         "groupId": "OG001",
+         "value": "109"
+        },
+        {
+         "groupId": "OG002",
+         "value": "74"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.46",
+           "spread": "154.1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.73",
+           "spread": "93.0"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.78",
+           "spread": "71.5"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline (Week 0) to Week 68 in Glycated Haemoglobin (HbA1c) (%)",
+     "description": "Change from baseline (week 0) to week 68 in HbA1c (%) is presented. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "Percenatge of HbA1c",
+     "timeFrame": "Baseline (week 0), week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "113"
+        },
+        {
+         "groupId": "OG001",
+         "value": "107"
+        },
+        {
+         "groupId": "OG002",
+         "value": "76"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.3",
+           "spread": "0.2"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-0.1",
+           "spread": "0.3"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.1",
+           "spread": "0.2"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline (Week 0) to Week 68 in Glycated Haemoglobin (HbA1c) (Millimoles Per Mole (mmol/Mol))",
+     "description": "Change from baseline (week 0) to week 68 in HbA1c is presented. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "mmol/mol",
+     "timeFrame": "Baseline (week 0), week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "113"
+        },
+        {
+         "groupId": "OG001",
+         "value": "107"
+        },
+        {
+         "groupId": "OG002",
+         "value": "76"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-2.8",
+           "spread": "2.6"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-1.0",
+           "spread": "2.7"
+          },
+          {
+           "groupId": "OG002",
+           "value": "1.2",
+           "spread": "2.5"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline (Week 0) to Week 68 in Fasting Plasma Glucose (mg/dL)",
+     "description": "Change from baseline (week 0) to week 68 in fasting plasma glucose is presented. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "mg/dL",
+     "timeFrame": "Baseline (week 0), week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "111"
+        },
+        {
+         "groupId": "OG001",
+         "value": "105"
+        },
+        {
+         "groupId": "OG002",
+         "value": "73"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-9.0",
+           "spread": "9.6"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-4.9",
+           "spread": "10.4"
+          },
+          {
+           "groupId": "OG002",
+           "value": "2.4",
+           "spread": "10.9"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline (Week 0) to Week 68 in Fasting Plasma Glucose (mmol/L)",
+     "description": "Change from baseline (week 0) to week 68 in fasting plasma glucose is presented. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "MEAN",
+     "dispersionType": "Standard Deviation",
+     "unitOfMeasure": "mmol/L",
+     "timeFrame": "Baseline (week 0), week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "111"
+        },
+        {
+         "groupId": "OG001",
+         "value": "105"
+        },
+        {
+         "groupId": "OG002",
+         "value": "73"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.5",
+           "spread": "0.5"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-0.3",
+           "spread": "0.6"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.1",
+           "spread": "0.6"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline (Week 0) to Week 68 in Fasting Serum Insulin (Milli-international Units Per Liter (mIU/L)): Ratio to Baseline",
+     "description": "Change from baseline (week 0) to week 68 in fasting serum insulin (measured in mIU/L) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Geometric Coefficient of Variation",
+     "unitOfMeasure": "Ratio of fasting serum insulin",
+     "timeFrame": "Baseline (week 0), week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "107"
+        },
+        {
+         "groupId": "OG001",
+         "value": "107"
+        },
+        {
+         "groupId": "OG002",
+         "value": "71"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.73",
+           "spread": "57.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.85",
+           "spread": "47.5"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.98",
+           "spread": "56.8"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline (Week 0) to Week 68 in Fasting Serum Insulin (Picomoles Per Liter (Pmol/L)): Ratio to Baseline",
+     "description": "Change from baseline (week 0) to week 68 in fasting serum insulin (measured in pmol/L) is presented as ratio to baseline. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "GEOMETRIC_MEAN",
+     "dispersionType": "Geometric Coefficient of Variation",
+     "unitOfMeasure": "Ratio of fasting serum insulin",
+     "timeFrame": "Baseline (week 0), week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "107"
+        },
+        {
+         "groupId": "OG001",
+         "value": "107"
+        },
+        {
+         "groupId": "OG002",
+         "value": "71"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.73",
+           "spread": "57.3"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.85",
+           "spread": "47.5"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0.98",
+           "spread": "56.8"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants at Baseline (Week 0) and Week 68 in Glycaemic Category (Normo-glycaemia, Pre-diabetes, Type 2 Diabetes (T2D))",
+     "description": "Number of participants in glycaemic categories, \"normo-glycaemia, pre-diabetes and type 2 diabetes\" at baseline (week 0) and 68 are presented. These categories were set as per the following criteria: 1) Normo-glycaemia: fasting plasma glucose (FPG) less than (\\<) 5.6 mmol/L (\\<100 mg/dL) and/or glycated haemoglobin (HbA1c) \\<5.7%; 2) Pre-diabetes: FPG 5.6 - 6.9 mmol/L (both inclusive), FPG 100 - 125 mg/dL (both inclusive) or HbA1c 5.7 - 6.4% (both inclusive); 3) Type 2 diabetes: FPG greater than or equal to (\\>=) 7.0 mmol/L (\\>=126 mg/dL) and/or HbA1c \\>=6.5%. Data is reported for 'in-trial' period: the uninterrupted time interval from date of randomization to date of last contact with trial site.",
+     "populationDescription": "FAS included all randomized participants. Overall Number of Participants Analyzed = participants with available data for this outcome measure.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "Baseline (week 0), week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "110"
+        },
+        {
+         "groupId": "OG001",
+         "value": "111"
+        },
+        {
+         "groupId": "OG002",
+         "value": "77"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "title": "Baseline (week 0): normo-glycaemia",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "72"
+          },
+          {
+           "groupId": "OG001",
+           "value": "74"
+          },
+          {
+           "groupId": "OG002",
+           "value": "47"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Baseline (week 0): pre-diabetes",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "38"
+          },
+          {
+           "groupId": "OG001",
+           "value": "37"
+          },
+          {
+           "groupId": "OG002",
+           "value": "30"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Baseline (week 0): type 2 diabetes",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0"
+          },
+          {
+           "groupId": "OG002",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 68: normo-glycaemia",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "104"
+          },
+          {
+           "groupId": "OG001",
+           "value": "89"
+          },
+          {
+           "groupId": "OG002",
+           "value": "38"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 68: pre-diabetes",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "5"
+          },
+          {
+           "groupId": "OG001",
+           "value": "21"
+          },
+          {
+           "groupId": "OG002",
+           "value": "36"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "title": "Week 68: type 2 diabetes",
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1"
+          },
+          {
+           "groupId": "OG002",
+           "value": "3"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants Who From Baseline (Week 0) to Week 68 Permanently Discontinued Randomized Trial Product",
+     "description": "Number of participants who from baseline (week 0) to week 68 permanently discontinued randomized trial product are presented.",
+     "populationDescription": "FAS included all randomized participants.",
+     "reportingStatus": "POSTED",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "timeFrame": "From baseline (week 0) to week 68",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "126"
+        },
+        {
+         "groupId": "OG001",
+         "value": "127"
+        },
+        {
+         "groupId": "OG002",
+         "value": "85"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "17"
+          },
+          {
+           "groupId": "OG001",
+           "value": "35"
+          },
+          {
+           "groupId": "OG002",
+           "value": "15"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Treatment Emergent Adverse Events (TEAEs) From Baseline (Week 0) to Week 75",
+     "description": "An adverse event (AE) was any untoward medical occurrence in a clinical trial participant that was temporally associated with the use of a medicinal product, whether or not considered related to the medicinal product. All AEs mentioned here are TEAEs defined as AEs, with the onset of the event occurred in the on-treatment period. A time-point was considered on treatment if any dose of trial product has been administrated within the prior 49 days.",
+     "populationDescription": "The safety analysis set (SAS) included all randomized participants exposed to at least one dose of randomized treatment.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "Events",
+     "timeFrame": "From baseline (week 0) to week 75",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "126"
+        },
+        {
+         "groupId": "OG001",
+         "value": "127"
+        },
+        {
+         "groupId": "OG002",
+         "value": "85"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "904"
+          },
+          {
+           "groupId": "OG001",
+           "value": "823"
+          },
+          {
+           "groupId": "OG002",
+           "value": "522"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Serious Adverse Events (SAEs) From Baseline (Week 0) to Week 75",
+     "description": "An AE was any untoward medical occurrence in a clinical trial participant that was temporally associated with the use of a medicinal product, whether or not considered related to the medicinal product. An SAE was defined as an AE that results in death, or is life-threatening, or requires inpatient hospitalization or causes prolongation of existing hospitalization, results in persistent or significant disability/incapacity, or is a congenital anomaly/birth defect. SAEs occurred based on the on-treatment period is presented. A time-point was considered on treatment if any dose of trial product has been administrated within the prior 49 days.",
+     "populationDescription": "SAS included all randomized participants exposed to at least one dose of randomized treatment.",
+     "reportingStatus": "POSTED",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "Events",
+     "timeFrame": "From baseline (week 0) to week 75",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Semaglutide 2.4 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG001",
+       "title": "Liraglutide 3.0 mg",
+       "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      },
+      {
+       "id": "OG002",
+       "title": "Pooled Placebo",
+       "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment."
+      }
+     ],
+     "denoms": [
+      {
+       "units": "Participants",
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "126"
+        },
+        {
+         "groupId": "OG001",
+         "value": "127"
+        },
+        {
+         "groupId": "OG002",
+         "value": "85"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "14"
+          },
+          {
+           "groupId": "OG001",
+           "value": "18"
+          },
+          {
+           "groupId": "OG002",
+           "value": "9"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "adverseEventsModule": {
+   "frequencyThreshold": "5",
+   "timeFrame": "From week 0 to week 75",
+   "description": "All presented AEs are treatment-emergent (i.e., TEAEs). TEAEs defined as AEs, with the onset of the event occurred in the on-treatment period. Results are based on the SAS which included all randomized participants exposed to at least one dose of randomized treatment.",
+   "eventGroups": [
+    {
+     "id": "EG000",
+     "title": "Semaglutide 2.4 mg",
+     "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.24, 0.5, 1.0, 1.7 milligram (mg)) to the maintenance dose of semaglutide 2.4 mg once weekly (16-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). In week 44, all participants switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 126,
+     "seriousNumAffected": 10,
+     "seriousNumAtRisk": 126,
+     "otherNumAffected": 115,
+     "otherNumAtRisk": 126
+    },
+    {
+     "id": "EG001",
+     "title": "Liraglutide 3.0 mg",
+     "description": "The trial included an initial dose-escalation period during which the dose was gradually increased (0.6, 1.2, 1.8, 2.4 mg) to the maintenance dose of liraglutide 3.0 mg once daily (4-week dose-escalation period). After the dose escalation period, treatment continued on the maintenance dose up to week 68 (end of treatment). A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 127,
+     "seriousNumAffected": 14,
+     "seriousNumAtRisk": 127,
+     "otherNumAffected": 115,
+     "otherNumAtRisk": 127
+    },
+    {
+     "id": "EG002",
+     "title": "Pooled Placebo",
+     "description": "Participants received placebo matched to either once weekly semaglutide or once daily liraglutide up to week 68 (end of treatment). In week 44, all participants randomized to semaglutide placebo switched from the PDS290 pen-injector to the DV3396 single-dose pen-injector. A follow-up visit (end of trial) for safety assessments was scheduled 7 weeks after end of treatment.",
+     "deathsNumAffected": 0,
+     "deathsNumAtRisk": 85,
+     "seriousNumAffected": 6,
+     "seriousNumAtRisk": 85,
+     "otherNumAffected": 68,
+     "otherNumAtRisk": 85
+    }
+   ],
+   "seriousEvents": [
+    {
+     "term": "Acute kidney injury",
+     "organSystem": "Renal and urinary disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Acute respiratory failure",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Anaphylactic reaction",
+     "organSystem": "Immune system disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Aortic stenosis",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Asthma",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Atrial flutter",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Basal cell carcinoma",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Bradyarrhythmia",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "COVID-19 pneumonia",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Cardiac ablation",
+     "organSystem": "Surgical and medical procedures",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Cardiac failure congestive",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Chest discomfort",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Cholecystitis acute",
+     "organSystem": "Hepatobiliary disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Cholecystitis infective",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Cholelithiasis",
+     "organSystem": "Hepatobiliary disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Clear cell renal cell carcinoma",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Coronary artery occlusion",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Foot deformity",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Influenza",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Invasive ductal breast carcinoma",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Invasive lobular breast carcinoma",
+     "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Lactose intolerance",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Lumbar radiculopathy",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Major depression",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Non-cardiac chest pain",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Osteoarthritis",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Osteomyelitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Osteonecrosis",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Post procedural drainage",
+     "organSystem": "Surgical and medical procedures",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Pulmonary embolism",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Sepsis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Sinus node dysfunction",
+     "organSystem": "Cardiac disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Streptococcal sepsis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Transient ischaemic attack",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Uterine enlargement",
+     "organSystem": "Reproductive system and breast disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Vertigo",
+     "organSystem": "Ear and labyrinth disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Viral sepsis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 0,
+       "numAffected": 0,
+       "numAtRisk": 85
+      }
+     ]
+    }
+   ],
+   "otherEvents": [
+    {
+     "term": "Abdominal distension",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 9,
+       "numAffected": 7,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 10,
+       "numAffected": 9,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 8,
+       "numAffected": 7,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Abdominal pain",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 8,
+       "numAffected": 8,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Arthralgia",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 8,
+       "numAffected": 8,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 15,
+       "numAffected": 14,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Back pain",
+     "organSystem": "Musculoskeletal and connective tissue disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 10,
+       "numAffected": 9,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 10,
+       "numAffected": 9,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Bronchitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 6,
+       "numAffected": 5,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 6,
+       "numAffected": 5,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "COVID-19",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 11,
+       "numAffected": 11,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 5,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Constipation",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 80,
+       "numAffected": 49,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 52,
+       "numAffected": 40,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 24,
+       "numAffected": 20,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Cough",
+     "organSystem": "Respiratory, thoracic and mediastinal disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 8,
+       "numAffected": 7,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 4,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Decreased appetite",
+     "organSystem": "Metabolism and nutrition disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 15,
+       "numAffected": 15,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 18,
+       "numAffected": 16,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Diarrhoea",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 51,
+       "numAffected": 35,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 37,
+       "numAffected": 23,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 26,
+       "numAffected": 22,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Dizziness",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 11,
+       "numAffected": 10,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 8,
+       "numAffected": 7,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Dry mouth",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 6,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 5,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Dyspepsia",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 14,
+       "numAffected": 11,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 16,
+       "numAffected": 15,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 7,
+       "numAffected": 5,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Eructation",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 20,
+       "numAffected": 17,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Fatigue",
+     "organSystem": "General disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 12,
+       "numAffected": 12,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 17,
+       "numAffected": 14,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Flatulence",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 13,
+       "numAffected": 10,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Gastrooesophageal reflux disease",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 14,
+       "numAffected": 12,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 13,
+       "numAffected": 11,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Headache",
+     "organSystem": "Nervous system disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 46,
+       "numAffected": 20,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 20,
+       "numAffected": 18,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 12,
+       "numAffected": 10,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Hypertension",
+     "organSystem": "Vascular disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 8,
+       "numAffected": 8,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Influenza",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 4,
+       "numAffected": 4,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 14,
+       "numAffected": 14,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 6,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Insomnia",
+     "organSystem": "Psychiatric disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 7,
+       "numAffected": 7,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Nasopharyngitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 10,
+       "numAffected": 10,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 13,
+       "numAffected": 11,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 11,
+       "numAffected": 9,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Nausea",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 130,
+       "numAffected": 77,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 102,
+       "numAffected": 75,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 24,
+       "numAffected": 19,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Rash",
+     "organSystem": "Skin and subcutaneous tissue disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 3,
+       "numAffected": 3,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 5,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Seasonal allergy",
+     "organSystem": "Immune system disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 1,
+       "numAffected": 1,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 10,
+       "numAffected": 5,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 5,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Sinusitis",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 9,
+       "numAffected": 8,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 8,
+       "numAffected": 8,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 14,
+       "numAffected": 13,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Upper respiratory tract infection",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 11,
+       "numAffected": 9,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 26,
+       "numAffected": 19,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 23,
+       "numAffected": 18,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Urinary tract infection",
+     "organSystem": "Infections and infestations",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 10,
+       "numAffected": 7,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 5,
+       "numAffected": 5,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 2,
+       "numAffected": 2,
+       "numAtRisk": 85
+      }
+     ]
+    },
+    {
+     "term": "Vomiting",
+     "organSystem": "Gastrointestinal disorders",
+     "sourceVocabulary": "MedDRA 23",
+     "assessmentType": "SYSTEMATIC_ASSESSMENT",
+     "stats": [
+      {
+       "groupId": "EG000",
+       "numEvents": 50,
+       "numAffected": 32,
+       "numAtRisk": 126
+      },
+      {
+       "groupId": "EG001",
+       "numEvents": 34,
+       "numAffected": 26,
+       "numAtRisk": 127
+      },
+      {
+       "groupId": "EG002",
+       "numEvents": 6,
+       "numAffected": 5,
+       "numAtRisk": 85
+      }
+     ]
+    }
+   ]
+  },
+  "moreInfoModule": {
+   "certainAgreement": {
+    "piSponsorEmployee": false,
+    "restrictionType": "OTHER",
+    "restrictiveAgreement": true,
+    "otherDetails": "At the end of the trial, one or more scientific publications may be prepared collaboratively by the investigator(s) and Novo Nordisk. Novo Nordisk reserves the right to postpone publication and/or communication for up to 60 days to protect intellectual property."
+   },
+   "pointOfContact": {
+    "title": "Clinical Reporting Office (2834)",
+    "organization": "Novo Nordisk A/S",
+    "email": "clinicaltrials@novonordisk.com",
+    "phone": "(+1) 866-867-7178"
+   }
+  }
+ },
+ "documentSection": {
+  "largeDocumentModule": {
+   "largeDocs": [
+    {
+     "typeAbbrev": "Prot",
+     "hasProtocol": true,
+     "hasSap": false,
+     "hasIcf": false,
+     "label": "Study Protocol",
+     "date": "2020-11-25",
+     "uploadDate": "2022-03-21T03:31",
+     "filename": "Prot_000.pdf",
+     "size": 1324209
+    },
+    {
+     "typeAbbrev": "SAP",
+     "hasProtocol": false,
+     "hasSap": true,
+     "hasIcf": false,
+     "label": "Statistical Analysis Plan",
+     "date": "2021-07-08",
+     "uploadDate": "2022-03-21T03:31",
+     "filename": "SAP_001.pdf",
+     "size": 552012
+    }
+   ]
+  }
+ },
+ "derivedSection": {
+  "miscInfoModule": {
+   "versionHolder": "2026-12-08",
+   "submissionTracking": {
+    "firstMcpInfo": {
+     "postDateStruct": {
+      "date": "2022-04-15",
+      "type": "ACTUAL"
+     }
+    }
+   }
+  },
+  "conditionBrowseModule": {
+   "meshes": [
+    {
+     "id": "D050177",
+     "term": "Overweight"
+    },
+    {
+     "id": "D009765",
+     "term": "Obesity"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D044343",
+     "term": "Overnutrition"
+    },
+    {
+     "id": "D009748",
+     "term": "Nutrition Disorders"
+    },
+    {
+     "id": "D009750",
+     "term": "Nutritional and Metabolic Diseases"
+    },
+    {
+     "id": "D001835",
+     "term": "Body Weight"
+    },
+    {
+     "id": "D012816",
+     "term": "Signs and Symptoms"
+    },
+    {
+     "id": "D013568",
+     "term": "Pathological Conditions, Signs and Symptoms"
+    }
+   ]
+  },
+  "interventionBrowseModule": {
+   "meshes": [
+    {
+     "id": "C000591245",
+     "term": "semaglutide"
+    },
+    {
+     "id": "D000069450",
+     "term": "Liraglutide"
+    }
+   ],
+   "ancestors": [
+    {
+     "id": "D052216",
+     "term": "Glucagon-Like Peptide 1"
+    },
+    {
+     "id": "D004763",
+     "term": "Glucagon-Like Peptides"
+    },
+    {
+     "id": "D052336",
+     "term": "Proglucagon"
+    },
+    {
+     "id": "D005768",
+     "term": "Gastrointestinal Hormones"
+    },
+    {
+     "id": "D006728",
+     "term": "Hormones"
+    },
+    {
+     "id": "D006730",
+     "term": "Hormones, Hormone Substitutes, and Hormone Antagonists"
+    }
+   ]
+  }
+ },
+ "hasResults": true
+}

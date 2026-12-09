@@ -1,0 +1,2564 @@
+{
+ "ontology": {
+  "ingredient": {
+   "rxcui": "1991302",
+   "name": "semaglutide"
+  },
+  "brands": [
+   {
+    "rxcui": "1991307",
+    "name": "Ozempic"
+   },
+   {
+    "rxcui": "2200645",
+    "name": "Rybelsus"
+   },
+   {
+    "rxcui": "2553502",
+    "name": "Wegovy"
+   }
+  ],
+  "clinical_drugs": [
+   {
+    "rxcui": "2200644",
+    "name": "semaglutide 14 MG Oral Tablet",
+    "dose_mg": 14.0,
+    "route": "oral"
+   },
+   {
+    "rxcui": "2200652",
+    "name": "semaglutide 3 MG Oral Tablet",
+    "dose_mg": 3.0,
+    "route": "oral"
+   },
+   {
+    "rxcui": "2200656",
+    "name": "semaglutide 7 MG Oral Tablet",
+    "dose_mg": 7.0,
+    "route": "oral"
+   },
+   {
+    "rxcui": "2398841",
+    "name": "3 ML semaglutide 1.34 MG/ML Pen Injector",
+    "dose_mg": 4.02,
+    "route": "subcutaneous"
+   },
+   {
+    "rxcui": "2553501",
+    "name": "0.5 ML semaglutide 0.5 MG/ML Auto-Injector",
+    "dose_mg": 0.25,
+    "route": "subcutaneous"
+   },
+   {
+    "rxcui": "2553601",
+    "name": "0.5 ML semaglutide 1 MG/ML Auto-Injector",
+    "dose_mg": 0.5,
+    "route": "subcutaneous"
+   },
+   {
+    "rxcui": "2553802",
+    "name": "0.5 ML semaglutide 2 MG/ML Auto-Injector",
+    "dose_mg": 1.0,
+    "route": "subcutaneous"
+   },
+   {
+    "rxcui": "2553901",
+    "name": "0.75 ML semaglutide 2.27 MG/ML Auto-Injector",
+    "dose_mg": 1.7,
+    "route": "subcutaneous"
+   },
+   {
+    "rxcui": "2554102",
+    "name": "0.75 ML semaglutide 3.2 MG/ML Auto-Injector",
+    "dose_mg": 2.4,
+    "route": "subcutaneous"
+   },
+   {
+    "rxcui": "2599362",
+    "name": "3 ML semaglutide 2.68 MG/ML Pen Injector",
+    "dose_mg": 8.04,
+    "route": "subcutaneous"
+   },
+   {
+    "rxcui": "2619152",
+    "name": "0.25 MG, 0.5 MG Dose 3 ML semaglutide 0.68 MG/ML Pen Injector",
+    "dose_mg": 0.25,
+    "route": "subcutaneous"
+   },
+   {
+    "rxcui": "2707547",
+    "name": "semaglutide 1.5 MG Oral Tablet",
+    "dose_mg": 1.5,
+    "route": "oral"
+   },
+   {
+    "rxcui": "2707551",
+    "name": "semaglutide 4 MG Oral Tablet",
+    "dose_mg": 4.0,
+    "route": "oral"
+   },
+   {
+    "rxcui": "2707555",
+    "name": "semaglutide 9 MG Oral Tablet",
+    "dose_mg": 9.0,
+    "route": "oral"
+   },
+   {
+    "rxcui": "2730163",
+    "name": "semaglutide 25 MG Oral Tablet",
+    "dose_mg": 25.0,
+    "route": "oral"
+   },
+   {
+    "rxcui": "2739768",
+    "name": "0.75 ML semaglutide 9.6 MG/ML Auto-Injector",
+    "dose_mg": 7.2,
+    "route": "subcutaneous"
+   },
+   {
+    "rxcui": "2745801",
+    "name": "3 ML semaglutide 3.2 MG/ML Pen Injector",
+    "dose_mg": 9.6,
+    "route": "subcutaneous"
+   }
+  ],
+  "comparators": {
+   "liraglutide": "475968"
+  }
+ },
+ "graph": {
+  "directed": true,
+  "multigraph": true,
+  "graph": {},
+  "nodes": [
+   {
+    "kind": "Ingredient",
+    "label": "semaglutide",
+    "id": "RXCUI:1991302"
+   },
+   {
+    "kind": "Brand",
+    "label": "Ozempic",
+    "id": "RXCUI:1991307"
+   },
+   {
+    "kind": "Brand",
+    "label": "Rybelsus",
+    "id": "RXCUI:2200645"
+   },
+   {
+    "kind": "Brand",
+    "label": "Wegovy",
+    "id": "RXCUI:2553502"
+   },
+   {
+    "kind": "Trial",
+    "label": "STEP 1",
+    "id": "NCT:NCT03548935"
+   },
+   {
+    "kind": "ClinicalDrug",
+    "label": "0.75 ML semaglutide 3.2 MG/ML Auto-Injector",
+    "id": "RXCUI:2554102"
+   },
+   {
+    "kind": "Condition",
+    "label": "Nutrition Disorders",
+    "id": "MESH:D009748"
+   },
+   {
+    "kind": "Condition",
+    "label": "Overweight",
+    "id": "MESH:D050177"
+   },
+   {
+    "kind": "Condition",
+    "label": "Obesity",
+    "id": "MESH:D009765"
+   },
+   {
+    "kind": "Paper",
+    "label": "PMID 33567185",
+    "id": "PMID:33567185"
+   },
+   {
+    "kind": "Trial",
+    "label": "STEP 2",
+    "id": "NCT:NCT03552757"
+   },
+   {
+    "kind": "ClinicalDrug",
+    "label": "0.5 ML semaglutide 2 MG/ML Auto-Injector",
+    "id": "RXCUI:2553802"
+   },
+   {
+    "kind": "Condition",
+    "label": "Diabetes Mellitus, Type 2",
+    "id": "MESH:D003924"
+   },
+   {
+    "kind": "Paper",
+    "label": "PMID 33667417",
+    "id": "PMID:33667417"
+   },
+   {
+    "kind": "Trial",
+    "label": "STEP 3",
+    "id": "NCT:NCT03611582"
+   },
+   {
+    "kind": "Paper",
+    "label": "PMID 33625476",
+    "id": "PMID:33625476"
+   },
+   {
+    "kind": "Trial",
+    "label": "STEP 4",
+    "id": "NCT:NCT03548987"
+   },
+   {
+    "kind": "Paper",
+    "label": "PMID 33755728",
+    "id": "PMID:33755728"
+   },
+   {
+    "kind": "Trial",
+    "label": "STEP 5",
+    "id": "NCT:NCT03693430"
+   },
+   {
+    "kind": "Trial",
+    "label": "STEP 8",
+    "id": "NCT:NCT04074161"
+   },
+   {
+    "kind": "Ingredient",
+    "label": "liraglutide",
+    "id": "RXCUI:475968"
+   },
+   {
+    "kind": "Paper",
+    "label": "PMID 35015037",
+    "id": "PMID:35015037"
+   },
+   {
+    "kind": "Trial",
+    "label": "STEP TEENS",
+    "id": "NCT:NCT04102189"
+   },
+   {
+    "kind": "Paper",
+    "label": "PMID 36322838",
+    "id": "PMID:36322838"
+   },
+   {
+    "kind": "Trial",
+    "label": "SUSTAIN 1",
+    "id": "NCT:NCT02054897"
+   },
+   {
+    "kind": "ClinicalDrug",
+    "label": "0.5 ML semaglutide 1 MG/ML Auto-Injector",
+    "id": "RXCUI:2553601"
+   },
+   {
+    "kind": "Condition",
+    "label": "Diabetes Mellitus",
+    "id": "MESH:D003920"
+   },
+   {
+    "kind": "Paper",
+    "label": "PMID 28110911",
+    "id": "PMID:28110911"
+   },
+   {
+    "kind": "Paper",
+    "label": "PMID 29907893",
+    "id": "PMID:29907893"
+   },
+   {
+    "kind": "Trial",
+    "label": "PIONEER 1",
+    "id": "NCT:NCT02906930"
+   },
+   {
+    "kind": "ClinicalDrug",
+    "label": "semaglutide 3 MG Oral Tablet",
+    "id": "RXCUI:2200652"
+   },
+   {
+    "kind": "ClinicalDrug",
+    "label": "semaglutide 7 MG Oral Tablet",
+    "id": "RXCUI:2200656"
+   },
+   {
+    "kind": "ClinicalDrug",
+    "label": "semaglutide 14 MG Oral Tablet",
+    "id": "RXCUI:2200644"
+   },
+   {
+    "kind": "Paper",
+    "label": "PMID 31186300",
+    "id": "PMID:31186300"
+   },
+   {
+    "kind": "Trial",
+    "label": "SELECT",
+    "id": "NCT:NCT03574597"
+   },
+   {
+    "kind": "Paper",
+    "label": "PMID 37952131",
+    "id": "PMID:37952131"
+   }
+  ],
+  "edges": [
+   {
+    "rel": "BRAND_OF",
+    "source": "RXCUI:1991307",
+    "target": "RXCUI:1991302",
+    "key": 0
+   },
+   {
+    "rel": "BRAND_OF",
+    "source": "RXCUI:2200645",
+    "target": "RXCUI:1991302",
+    "key": 0
+   },
+   {
+    "rel": "BRAND_OF",
+    "source": "RXCUI:2553502",
+    "target": "RXCUI:1991302",
+    "key": 0
+   },
+   {
+    "rel": "TESTS",
+    "arm": "Semaglutide s.c. 2.4 mg once weekly",
+    "source": "NCT:NCT03548935",
+    "target": "RXCUI:2554102",
+    "key": 0
+   },
+   {
+    "rel": "STUDIES",
+    "source": "NCT:NCT03548935",
+    "target": "MESH:D009748",
+    "key": 0
+   },
+   {
+    "rel": "STUDIES",
+    "source": "NCT:NCT03548935",
+    "target": "MESH:D050177",
+    "key": 0
+   },
+   {
+    "rel": "STUDIES",
+    "source": "NCT:NCT03548935",
+    "target": "MESH:D009765",
+    "key": 0
+   },
+   {
+    "rel": "REPORTED_IN",
+    "source": "NCT:NCT03548935",
+    "target": "PMID:33567185",
+    "key": 0
+   },
+   {
+    "rel": "HAS_INGREDIENT",
+    "source": "RXCUI:2554102",
+    "target": "RXCUI:1991302",
+    "key": 0
+   },
+   {
+    "rel": "HAS_INGREDIENT",
+    "source": "RXCUI:2554102",
+    "target": "RXCUI:1991302",
+    "key": 1
+   },
+   {
+    "rel": "HAS_INGREDIENT",
+    "source": "RXCUI:2554102",
+    "target": "RXCUI:1991302",
+    "key": 2
+   },
+   {
+    "rel": "HAS_INGREDIENT",
+    "source": "RXCUI:2554102",
+    "target": "RXCUI:1991302",
+    "key": 3
+   },
+   {
+    "rel": "HAS_INGREDIENT",
+    "source": "RXCUI:2554102",
+    "target": "RXCUI:1991302",
+    "key": 4
+   },
+   {
+    "rel": "HAS_INGREDIENT",
+    "source": "RXCUI:2554102",
+    "target": "RXCUI:1991302",
+    "key": 5
+   },
+   {
+    "rel": "HAS_INGREDIENT",
+    "source": "RXCUI:2554102",
+    "target": "RXCUI:1991302",
+    "key": 6
+   },
+   {
+    "rel": "HAS_INGREDIENT",
+    "source": "RXCUI:2554102",
+    "target": "RXCUI:1991302",
+    "key": 7
+   },
+   {
+    "rel": "TESTS",
+    "arm": "Semaglutide 1.0 mg",
+    "source": "NCT:NCT03552757",
+    "target": "RXCUI:2553802",
+    "key": 0
+   },
+   {
+    "rel": "TESTS",
+    "arm": "Semaglutide 2.4 mg",
+    "source": "NCT:NCT03552757",
+    "target": "RXCUI:2554102",
+    "key": 0
+   },
+   {
+    "rel": "STUDIES",
+    "source": "NCT:NCT03552757",
+    "target": "MESH:D009765",
+    "key": 0
+   },
+   {
+    "rel": "STUDIES",
+    "source": "NCT:NCT03552757",
+    "target": "MESH:D050177",
+    "key": 0
+   },
+   {
+    "rel": "STUDIES",
+    "source": "NCT:NCT03552757",
+    "target": "MESH:D003924",
+    "key": 0
+   },
+   {
+    "rel": "REPORTED_IN",
+    "source": "NCT:NCT03552757",
+    "target": "PMID:33667417",
+    "key": 0
+   },
+   {
+    "rel": "HAS_INGREDIENT",
+    "source": "RXCUI:2553802",
+    "target": "RXCUI:1991302",
+    "key": 0
+   },
+   {
+    "rel": "HAS_INGREDIENT",
+    "source": "RXCUI:2553802",
+    "target": "RXCUI:1991302",
+    "key": 1
+   },
+   {
+    "rel": "TESTS",
+    "arm": "Semaglutide",
+    "source": "NCT:NCT03611582",
+    "target": "RXCUI:2554102",
+    "key": 0
+   },
+   {
+    "rel": "STUDIES",
+    "source": "NCT:NCT03611582",
+    "target": "MESH:D050177",
+    "key": 0
+   },
+   {
+    "rel": "STUDIES",
+    "source": "NCT:NCT03611582",
+    "target": "MESH:D009765",
+    "key": 0
+   },
+   {
+    "rel": "REPORTED_IN",
+    "source": "NCT:NCT03611582",
+    "target": "PMID:33625476",
+    "key": 0
+   },
+   {
+    "rel": "TESTS",
+    "arm": "continued subcutaneous semaglutide",
+    "source": "NCT:NCT03548987",
+    "target": "RXCUI:2554102",
+    "key": 0
+   },
+   {
+    "rel": "STUDIES",
+    "source": "NCT:NCT03548987",
+    "target": "MESH:D009748",
+    "key": 0
+   },
+   {
+    "rel": "STUDIES",
+    "source": "NCT:NCT03548987",
+    "target": "MESH:D009765",
+    "key": 0
+   },
+   {
+    "rel": "REPORTED_IN",
+    "source": "NCT:NCT03548987",
+    "target": "PMID:33755728",
+    "key": 0
+   },
+   {
+    "rel": "TESTS",
+    "arm": "Semaglutide 2.4 mg",
+    "source": "NCT:NCT03693430",
+    "target": "RXCUI:2554102",
+    "key": 0
+   },
+   {
+    "rel": "STUDIES",
+    "source": "NCT:NCT03693430",
+    "target": "MESH:D050177",
+    "key": 0
+   },
+   {
+    "rel": "STUDIES",
+    "source": "NCT:NCT03693430",
+    "target": "MESH:D009765",
+    "key": 0
+   },
+   {
+    "rel": "TESTS",
+    "arm": "Semaglutide",
+    "source": "NCT:NCT04074161",
+    "target": "RXCUI:2554102",
+    "key": 0
+   },
+   {
+    "rel": "TESTS",
+    "arm": "Liraglutide",
+    "source": "NCT:NCT04074161",
+    "target": "RXCUI:475968",
+    "key": 0
+   },
+   {
+    "rel": "STUDIES",
+    "source": "NCT:NCT04074161",
+    "target": "MESH:D050177",
+    "key": 0
+   },
+   {
+    "rel": "STUDIES",
+    "source": "NCT:NCT04074161",
+    "target": "MESH:D009765",
+    "key": 0
+   },
+   {
+    "rel": "REPORTED_IN",
+    "source": "NCT:NCT04074161",
+    "target": "PMID:35015037",
+    "key": 0
+   },
+   {
+    "rel": "TESTS",
+    "arm": "Semaglutide",
+    "source": "NCT:NCT04102189",
+    "target": "RXCUI:2554102",
+    "key": 0
+   },
+   {
+    "rel": "STUDIES",
+    "source": "NCT:NCT04102189",
+    "target": "MESH:D050177",
+    "key": 0
+   },
+   {
+    "rel": "STUDIES",
+    "source": "NCT:NCT04102189",
+    "target": "MESH:D009765",
+    "key": 0
+   },
+   {
+    "rel": "REPORTED_IN",
+    "source": "NCT:NCT04102189",
+    "target": "PMID:36322838",
+    "key": 0
+   },
+   {
+    "rel": "TESTS",
+    "arm": "0\u00b75 mg semaglutide",
+    "source": "NCT:NCT02054897",
+    "target": "RXCUI:2553601",
+    "key": 0
+   },
+   {
+    "rel": "TESTS",
+    "arm": "1\u00b70 mg semaglutide",
+    "source": "NCT:NCT02054897",
+    "target": "RXCUI:2553802",
+    "key": 0
+   },
+   {
+    "rel": "STUDIES",
+    "source": "NCT:NCT02054897",
+    "target": "MESH:D003920",
+    "key": 0
+   },
+   {
+    "rel": "STUDIES",
+    "source": "NCT:NCT02054897",
+    "target": "MESH:D003924",
+    "key": 0
+   },
+   {
+    "rel": "STUDIES",
+    "source": "NCT:NCT02054897",
+    "target": "MESH:D003924",
+    "key": 1
+   },
+   {
+    "rel": "REPORTED_IN",
+    "source": "NCT:NCT02054897",
+    "target": "PMID:28110911",
+    "key": 0
+   },
+   {
+    "rel": "REPORTED_IN",
+    "source": "NCT:NCT02054897",
+    "target": "PMID:29907893",
+    "key": 0
+   },
+   {
+    "rel": "HAS_INGREDIENT",
+    "source": "RXCUI:2553601",
+    "target": "RXCUI:1991302",
+    "key": 0
+   },
+   {
+    "rel": "TESTS",
+    "arm": "3 mg oral semaglutide",
+    "source": "NCT:NCT02906930",
+    "target": "RXCUI:2200652",
+    "key": 0
+   },
+   {
+    "rel": "TESTS",
+    "arm": "7 mg oral semaglutide",
+    "source": "NCT:NCT02906930",
+    "target": "RXCUI:2200656",
+    "key": 0
+   },
+   {
+    "rel": "TESTS",
+    "arm": "14 mg oral semaglutide",
+    "source": "NCT:NCT02906930",
+    "target": "RXCUI:2200644",
+    "key": 0
+   },
+   {
+    "rel": "STUDIES",
+    "source": "NCT:NCT02906930",
+    "target": "MESH:D003920",
+    "key": 0
+   },
+   {
+    "rel": "STUDIES",
+    "source": "NCT:NCT02906930",
+    "target": "MESH:D003924",
+    "key": 0
+   },
+   {
+    "rel": "STUDIES",
+    "source": "NCT:NCT02906930",
+    "target": "MESH:D003924",
+    "key": 1
+   },
+   {
+    "rel": "REPORTED_IN",
+    "source": "NCT:NCT02906930",
+    "target": "PMID:31186300",
+    "key": 0
+   },
+   {
+    "rel": "HAS_INGREDIENT",
+    "source": "RXCUI:2200652",
+    "target": "RXCUI:1991302",
+    "key": 0
+   },
+   {
+    "rel": "HAS_INGREDIENT",
+    "source": "RXCUI:2200656",
+    "target": "RXCUI:1991302",
+    "key": 0
+   },
+   {
+    "rel": "HAS_INGREDIENT",
+    "source": "RXCUI:2200644",
+    "target": "RXCUI:1991302",
+    "key": 0
+   },
+   {
+    "rel": "TESTS",
+    "arm": "Semaglutide",
+    "source": "NCT:NCT03574597",
+    "target": "RXCUI:2554102",
+    "key": 0
+   },
+   {
+    "rel": "STUDIES",
+    "source": "NCT:NCT03574597",
+    "target": "MESH:D050177",
+    "key": 0
+   },
+   {
+    "rel": "STUDIES",
+    "source": "NCT:NCT03574597",
+    "target": "MESH:D009765",
+    "key": 0
+   },
+   {
+    "rel": "REPORTED_IN",
+    "source": "NCT:NCT03574597",
+    "target": "PMID:37952131",
+    "key": 0
+   }
+  ]
+ },
+ "trials": {
+  "NCT03548935": {
+   "population": "Adults with obesity (BMI \u226530 kg/m\u00b2) or overweight (BMI \u226527 kg/m\u00b2) with at least one weight-related comorbidity, without diabetes; participants had a history of unsuccessful dietary weight loss.",
+   "has_type2_diabetes": false,
+   "arms": [
+    {
+     "label": "Semaglutide s.c. 2.4 mg once weekly",
+     "drug": "semaglutide",
+     "dose_mg": 2.4,
+     "route": "subcutaneous",
+     "frequency": "once weekly"
+    },
+    {
+     "label": "Semaglutide placebo",
+     "drug": "placebo",
+     "dose_mg": null,
+     "route": "subcutaneous",
+     "frequency": "once weekly"
+    }
+   ],
+   "nct_id": "NCT03548935",
+   "acronym": "STEP 1",
+   "duration_weeks": 68,
+   "sources_agree": false,
+   "reconciliation_note": "The paper reports the week-68 treatment-policy estimates for everyone randomized (\u221214.9% and \u22122.4%); the registry also reports in-trial observed-at-timepoint estimates (\u221215.6% and \u22122.8%), plus separate on-treatment estimates. These are distinct analyses, so both in-trial registry and paper values are retained rather than treated as duplicates."
+  },
+  "NCT03552757": {
+   "population": "Adults with overweight or obesity (BMI \u226527 kg/m\u00b2), prior unsuccessful dietary weight loss, and type 2 diabetes diagnosed at least 180 days before screening; HbA1c 7\u201310%.",
+   "has_type2_diabetes": true,
+   "arms": [
+    {
+     "label": "Semaglutide 1.0 mg",
+     "drug": "semaglutide",
+     "dose_mg": 1.0,
+     "route": "subcutaneous",
+     "frequency": "once weekly"
+    },
+    {
+     "label": "Semaglutide 2.4 mg",
+     "drug": "semaglutide",
+     "dose_mg": 2.4,
+     "route": "subcutaneous",
+     "frequency": "once weekly"
+    },
+    {
+     "label": "Semaglutide placebo I/II",
+     "drug": "placebo",
+     "dose_mg": null,
+     "route": "subcutaneous",
+     "frequency": "once weekly"
+    }
+   ],
+   "nct_id": "NCT03552757",
+   "acronym": "STEP 2",
+   "duration_weeks": 68,
+   "sources_agree": true,
+   "reconciliation_note": "The paper reports week-68 body-weight estimates for everyone randomized (-9.6% with semaglutide 2.4 mg and -3.4% with placebo); the registry reports in-trial observed values (-9.9% and -3.3%). These differ by analysis population/estimand rather than representing duplicate values, so both are retained."
+  },
+  "NCT03611582": {
+   "population": "Adults without diabetes and with overweight or obesity who had made an unsuccessful dietary weight-loss effort; both groups received intensive behavioral therapy.",
+   "has_type2_diabetes": false,
+   "arms": [
+    {
+     "label": "Semaglutide",
+     "drug": "semaglutide",
+     "dose_mg": 2.4,
+     "route": "subcutaneous",
+     "frequency": "once weekly"
+    },
+    {
+     "label": "Semaglutide placebo",
+     "drug": "placebo",
+     "dose_mg": null,
+     "route": "subcutaneous",
+     "frequency": "once weekly"
+    }
+   ],
+   "nct_id": "NCT03611582",
+   "acronym": "STEP 3",
+   "duration_weeks": 68,
+   "sources_agree": false,
+   "reconciliation_note": "The paper reports estimated treatment-policy body-weight changes among everyone randomized (-16.0% and -5.7%), whereas the registry reports observed-at-timepoint values for its in-trial and on-treatment periods (-16.5%/-5.8% and -17.6%/-6.1%). These are distinct estimates and are retained separately; they are directionally similar but not numerically identical."
+  },
+  "NCT03548987": {
+   "population": "Adults with overweight or obesity (BMI \u226530 kg/m\u00b2, or \u226527 kg/m\u00b2 with a weight-related comorbidity), without diabetes, who completed a 20-week semaglutide run-in and were randomized to continue semaglutide or switch to placebo.",
+   "has_type2_diabetes": false,
+   "arms": [
+    {
+     "label": "continued subcutaneous semaglutide",
+     "drug": "semaglutide",
+     "dose_mg": 2.4,
+     "route": "subcutaneous",
+     "frequency": "once weekly"
+    },
+    {
+     "label": "switched to placebo",
+     "drug": "placebo",
+     "dose_mg": null,
+     "route": "subcutaneous",
+     "frequency": "once weekly"
+    }
+   ],
+   "nct_id": "NCT03548987",
+   "acronym": "STEP 4",
+   "duration_weeks": 68,
+   "sources_agree": false,
+   "reconciliation_note": "The paper reports the randomized-period change from week 20 to week 68 as -7.9% and +6.9%; the registry reports in-trial and on-treatment observed-at-timepoint values of -8.3%/+6.5% and -8.8%/+6.1%, respectively, plus change from run-in week 0 through week 68. These are not exact duplicates and are retained separately because the reporting period/analysis differs; the sources' randomized-period values are not identical."
+  },
+  "NCT03693430": {
+   "population": "Adults with BMI \u226530 kg/m\u00b2 or \u226527 kg/m\u00b2 with a weight-related comorbidity and a history of unsuccessful dietary weight-loss effort; people with HbA1c \u226548 mmol/mol (6.5%) were excluded.",
+   "has_type2_diabetes": false,
+   "arms": [
+    {
+     "label": "Semaglutide 2.4 mg",
+     "drug": "semaglutide",
+     "dose_mg": 2.4,
+     "route": "subcutaneous",
+     "frequency": "once weekly"
+    },
+    {
+     "label": "Placebo",
+     "drug": "placebo",
+     "dose_mg": null,
+     "route": "subcutaneous",
+     "frequency": "once weekly"
+    }
+   ],
+   "nct_id": "NCT03693430",
+   "acronym": "STEP 5",
+   "duration_weeks": 104,
+   "sources_agree": true,
+   "reconciliation_note": "The registry supplied the reported results; no linked paper was available for this trial, so there are no paper estimates to compare. Results are therefore registry-only."
+  },
+  "NCT04074161": {
+   "population": "Adults without diabetes with BMI \u226530, or BMI \u226527 with at least one weight-related comorbidity; the registry additionally describes a prior unsuccessful dietary weight-loss effort (N=338 in the paper).",
+   "has_type2_diabetes": false,
+   "arms": [
+    {
+     "label": "Semaglutide",
+     "drug": "semaglutide",
+     "dose_mg": 2.4,
+     "route": "subcutaneous",
+     "frequency": "once weekly"
+    },
+    {
+     "label": "Placebo (semaglutide)",
+     "drug": "placebo",
+     "dose_mg": null,
+     "route": "subcutaneous",
+     "frequency": "once weekly"
+    },
+    {
+     "label": "Liraglutide",
+     "drug": "liraglutide",
+     "dose_mg": 3.0,
+     "route": "subcutaneous",
+     "frequency": "once daily"
+    },
+    {
+     "label": "Placebo (liraglutide)",
+     "drug": "placebo",
+     "dose_mg": null,
+     "route": "subcutaneous",
+     "frequency": "once daily"
+    }
+   ],
+   "nct_id": "NCT04074161",
+   "acronym": "STEP 8",
+   "duration_weeks": 68,
+   "sources_agree": false,
+   "reconciliation_note": "The paper reports 68-week body-weight estimates of \u221215.8% (semaglutide), \u22126.4% (liraglutide), and \u22121.9% (pooled placebo); the registry reports visit-observed estimates of \u221216.4%, \u22126.4%, and \u22121.6%, respectively. Kept the distinct reported estimates rather than combining them; the paper\u2019s participant-counting/estimand basis was not specified in the extracted source."
+  },
+  "NCT04102189": {
+   "population": "Adolescents aged 12 to <18 years with overweight or obesity; the paper describes participants with obesity or overweight plus a weight-related coexisting condition, and reports that all but one had obesity.",
+   "has_type2_diabetes": false,
+   "arms": [
+    {
+     "label": "Semaglutide",
+     "drug": "semaglutide",
+     "dose_mg": 2.4,
+     "route": "subcutaneous",
+     "frequency": "once weekly"
+    },
+    {
+     "label": "Placebo",
+     "drug": "placebo",
+     "dose_mg": null,
+     "route": "none",
+     "frequency": "once weekly"
+    }
+   ],
+   "nct_id": "NCT04102189",
+   "acronym": "STEP TEENS",
+   "duration_weeks": 68,
+   "sources_agree": false,
+   "reconciliation_note": "The registry and paper report slightly different BMI changes at week 68 (registry: \u221216.2% and \u22120.1%; paper: \u221216.1% and 0.6%). The registry identifies its results as intention-to-treat/FAS; the paper extract does not clarify the population counted, so both sets are retained. The registry's eligibility description allows participants with or without type 2 diabetes, while the paper extract describes the studied cohort and indicates no participants with type 2 diabetes."
+  },
+  "NCT02054897": {
+   "population": "Treatment-naive adults with type 2 diabetes treated with diet and exercise alone for at least 30 days, with baseline HbA1c 7.0\u201310.0% and insufficient glycaemic control.",
+   "has_type2_diabetes": true,
+   "arms": [
+    {
+     "label": "0\u00b75 mg semaglutide",
+     "drug": "semaglutide",
+     "dose_mg": 0.5,
+     "route": "subcutaneous",
+     "frequency": "once weekly"
+    },
+    {
+     "label": "1\u00b70 mg semaglutide",
+     "drug": "semaglutide",
+     "dose_mg": 1.0,
+     "route": "subcutaneous",
+     "frequency": "once weekly"
+    },
+    {
+     "label": "placebo",
+     "drug": "placebo",
+     "dose_mg": null,
+     "route": "subcutaneous",
+     "frequency": "once weekly"
+    }
+   ],
+   "nct_id": "NCT02054897",
+   "acronym": "SUSTAIN 1",
+   "duration_weeks": 30,
+   "sources_agree": false,
+   "reconciliation_note": "Both sources report 30-week HbA1c and body-weight changes, but the values differ slightly. The paper reports everyone-randomised estimates; the registry reports Full Analysis Set results without a clear estimate/counting method, so the differences cannot be confirmed as an estimand-only discrepancy and both sets are retained."
+  },
+  "NCT02906930": {
+   "population": "Adults with type 2 diabetes insufficiently controlled on diet and exercise alone (registry eligibility: diabetes diagnosed for at least 30 days, HbA1c 7.0\u20139.5%).",
+   "has_type2_diabetes": true,
+   "arms": [
+    {
+     "label": "3 mg oral semaglutide",
+     "drug": "semaglutide",
+     "dose_mg": 3.0,
+     "route": "oral",
+     "frequency": "once daily"
+    },
+    {
+     "label": "7 mg oral semaglutide",
+     "drug": "semaglutide",
+     "dose_mg": 7.0,
+     "route": "oral",
+     "frequency": "once daily"
+    },
+    {
+     "label": "14 mg oral semaglutide",
+     "drug": "semaglutide",
+     "dose_mg": 14.0,
+     "route": "oral",
+     "frequency": "once daily"
+    },
+    {
+     "label": "Placebo",
+     "drug": "placebo",
+     "dose_mg": null,
+     "route": "oral",
+     "frequency": "once daily"
+    }
+   ],
+   "nct_id": "NCT02906930",
+   "acronym": "PIONEER 1",
+   "duration_weeks": 26,
+   "sources_agree": true,
+   "reconciliation_note": "Registry reports arm-level HbA1c and body-weight changes, while the paper reports placebo-adjusted HbA1c treatment-policy differences; these are different measures, not conflicting duplicates. Their HbA1c effects are broadly consistent (small differences likely reflect rounding/estimation); paper trial-product estimates and paper body-weight comparative results are omitted to keep the summary within the row limit."
+  },
+  "NCT03574597": {
+   "population": "Adults aged \u226545 years with BMI \u226527 kg/m\u00b2 and established cardiovascular disease, with no history of type 1 or type 2 diabetes.",
+   "has_type2_diabetes": false,
+   "arms": [
+    {
+     "label": "Semaglutide",
+     "drug": "semaglutide",
+     "dose_mg": 2.4,
+     "route": "subcutaneous",
+     "frequency": "once weekly"
+    },
+    {
+     "label": "Placebo (semaglutide)",
+     "drug": "placebo",
+     "dose_mg": null,
+     "route": "subcutaneous",
+     "frequency": "once weekly"
+    }
+   ],
+   "nct_id": "NCT03574597",
+   "acronym": "SELECT",
+   "duration_weeks": 240,
+   "sources_agree": true,
+   "reconciliation_note": "The paper and registry report the same primary-event counts (569 and 701), so the duplicate counts are represented from the paper; the registry specifies a 240-week time frame and an all-randomised analysis, while the paper excerpt does not specify either. The registry also reports 104-week body-weight changes, which are not in the paper results returned."
+  }
+ },
+ "evidence": [
+  {
+   "outcome": "Body weight change",
+   "timepoint_weeks": 68,
+   "arm": "semaglutide group",
+   "value": -14.9,
+   "unit": "%",
+   "who_counted": "everyone_randomised",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "The mean change in body weight from baseline to week 68 was -14.9% in the semaglutide group",
+   "nct_id": "NCT03548935",
+   "acronym": "STEP 1",
+   "source_ref": "PMID:33567185",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Body weight change",
+   "timepoint_weeks": 68,
+   "arm": "placebo group",
+   "value": -2.4,
+   "unit": "%",
+   "who_counted": "everyone_randomised",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "The mean change in body weight from baseline to week 68 was -14.9% in the semaglutide group as compared with -2.4% with placebo",
+   "nct_id": "NCT03548935",
+   "acronym": "STEP 1",
+   "source_ref": "PMID:33567185",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Body weight change (estimated treatment difference)",
+   "timepoint_weeks": 68,
+   "arm": "semaglutide group vs placebo group",
+   "value": -12.4,
+   "unit": "percentage points",
+   "who_counted": "everyone_randomised",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "for an estimated treatment difference of -12.4 percentage points",
+   "nct_id": "NCT03548935",
+   "acronym": "STEP 1",
+   "source_ref": "PMID:33567185",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in Body Weight (%) \u2014 in-trial observation period",
+   "timepoint_weeks": 68,
+   "arm": "Semaglutide 2.4 mg",
+   "value": -15.6,
+   "unit": "%",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "\"In-trial observation period\" ... \"value\": \"-15.6\"",
+   "nct_id": "NCT03548935",
+   "acronym": "STEP 1",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03548935",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in Body Weight (%) \u2014 in-trial observation period",
+   "timepoint_weeks": 68,
+   "arm": "Placebo",
+   "value": -2.8,
+   "unit": "%",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "\"In-trial observation period\" ... \"value\": \"-2.8\"",
+   "nct_id": "NCT03548935",
+   "acronym": "STEP 1",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03548935",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Body weight change",
+   "timepoint_weeks": 68,
+   "arm": "semaglutide group",
+   "value": -15.3,
+   "unit": "kg",
+   "who_counted": "everyone_randomised",
+   "is_primary": false,
+   "source": "paper",
+   "quote": "The change in body weight from baseline to week 68 was -15.3 kg in the semaglutide group",
+   "nct_id": "NCT03548935",
+   "acronym": "STEP 1",
+   "source_ref": "PMID:33567185",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Body weight change",
+   "timepoint_weeks": 68,
+   "arm": "placebo group",
+   "value": -2.6,
+   "unit": "kg",
+   "who_counted": "everyone_randomised",
+   "is_primary": false,
+   "source": "paper",
+   "quote": "as compared with -2.6 kg in the placebo group",
+   "nct_id": "NCT03548935",
+   "acronym": "STEP 1",
+   "source_ref": "PMID:33567185",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in Body Weight (kg)",
+   "timepoint_weeks": 68,
+   "arm": "Semaglutide 2.4 mg",
+   "value": -16.1,
+   "unit": "kg",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "\"Change in Body Weight (kg)\" ... \"value\": \"-16.1\"",
+   "nct_id": "NCT03548935",
+   "acronym": "STEP 1",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03548935",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in Body Weight (kg)",
+   "timepoint_weeks": 68,
+   "arm": "Placebo",
+   "value": -2.9,
+   "unit": "kg",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "\"Change in Body Weight (kg)\" ... \"value\": \"-2.9\"",
+   "nct_id": "NCT03548935",
+   "acronym": "STEP 1",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03548935",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Weight reduction of at least 5%",
+   "timepoint_weeks": 68,
+   "arm": "semaglutide group",
+   "value": 86.4,
+   "unit": "% (1047 participants)",
+   "who_counted": "everyone_randomised",
+   "is_primary": false,
+   "source": "paper",
+   "quote": "1047 participants [86.4%] ... achieved weight reductions of 5% or more",
+   "nct_id": "NCT03548935",
+   "acronym": "STEP 1",
+   "source_ref": "PMID:33567185",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Weight reduction of at least 5%",
+   "timepoint_weeks": 68,
+   "arm": "placebo group",
+   "value": 31.5,
+   "unit": "% (182 participants)",
+   "who_counted": "everyone_randomised",
+   "is_primary": false,
+   "source": "paper",
+   "quote": "182 [31.5%] ... achieved weight reductions of 5% or more",
+   "nct_id": "NCT03548935",
+   "acronym": "STEP 1",
+   "source_ref": "PMID:33567185",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Estimated change in mean body weight from baseline",
+   "timepoint_weeks": 68,
+   "arm": "semaglutide 2\u00b74 mg",
+   "value": -9.6,
+   "unit": "%",
+   "who_counted": "everyone_randomised",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "Estimated change in mean bodyweight from baseline to week 68 was -9\u00b76% (SE 0\u00b74) with semaglutide 2\u00b74 mg",
+   "nct_id": "NCT03552757",
+   "acronym": "STEP 2",
+   "source_ref": "PMID:33667417",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Estimated change in mean body weight from baseline",
+   "timepoint_weeks": 68,
+   "arm": "placebo",
+   "value": -3.4,
+   "unit": "%",
+   "who_counted": "everyone_randomised",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "Estimated change in mean bodyweight from baseline to week 68 was -9\u00b76% (SE 0\u00b74) with semaglutide 2\u00b74 mg vs -3\u00b74% (0\u00b74) with placebo.",
+   "nct_id": "NCT03552757",
+   "acronym": "STEP 2",
+   "source_ref": "PMID:33667417",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Estimated treatment difference in mean body-weight change",
+   "timepoint_weeks": 68,
+   "arm": "semaglutide 2\u00b74 mg vs placebo",
+   "value": -6.2,
+   "unit": "percentage points",
+   "who_counted": "everyone_randomised",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "Estimated treatment difference for semaglutide 2\u00b74 mg versus placebo was -6\u00b72 percentage points",
+   "nct_id": "NCT03552757",
+   "acronym": "STEP 2",
+   "source_ref": "PMID:33667417",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in body weight (%) \u2014 in-trial observation period",
+   "timepoint_weeks": 68,
+   "arm": "Semaglutide 2.4 mg",
+   "value": -9.9,
+   "unit": "percentage point of body weight",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "\"title\": \"In-trial observation period\"; \"value\": \"-9.9\"",
+   "nct_id": "NCT03552757",
+   "acronym": "STEP 2",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03552757",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in body weight (%) \u2014 in-trial observation period",
+   "timepoint_weeks": 68,
+   "arm": "Placebo",
+   "value": -3.3,
+   "unit": "percentage point of body weight",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "\"title\": \"In-trial observation period\"; \"value\": \"-3.3\"",
+   "nct_id": "NCT03552757",
+   "acronym": "STEP 2",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03552757",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in body weight (%)",
+   "timepoint_weeks": 68,
+   "arm": "Semaglutide 1.0 mg",
+   "value": -7.2,
+   "unit": "percentage point of body weight",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "\"title\": \"Semaglutide 2.4 mg Versus Semaglutide 1.0 mg\"; \"value\": \"-7.2\"",
+   "nct_id": "NCT03552757",
+   "acronym": "STEP 2",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03552757",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Achieved weight reduction of at least 5%",
+   "timepoint_weeks": 68,
+   "arm": "semaglutide 2\u00b74 mg",
+   "value": 68.8,
+   "unit": "% (267 of 388 patients)",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "At week 68, more patients on semaglutide 2\u00b74 mg than on placebo achieved weight reductions of at least 5% (267 [68\u00b78%] of 388 vs 107 [28\u00b75%] of 376;",
+   "nct_id": "NCT03552757",
+   "acronym": "STEP 2",
+   "source_ref": "PMID:33667417",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Achieved weight reduction of at least 5%",
+   "timepoint_weeks": 68,
+   "arm": "placebo",
+   "value": 28.5,
+   "unit": "% (107 of 376 patients)",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "At week 68, more patients on semaglutide 2\u00b74 mg than on placebo achieved weight reductions of at least 5% (267 [68\u00b78%] of 388 vs 107 [28\u00b75%] of 376;",
+   "nct_id": "NCT03552757",
+   "acronym": "STEP 2",
+   "source_ref": "PMID:33667417",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Body weight change from baseline",
+   "timepoint_weeks": 68,
+   "arm": "semaglutide, 2.4 mg",
+   "value": -16.0,
+   "unit": "%",
+   "who_counted": "everyone_randomised",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "the estimated mean body weight change from baseline was -16.0% for semaglutide",
+   "nct_id": "NCT03611582",
+   "acronym": "STEP 3",
+   "source_ref": "PMID:33625476",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Body weight change from baseline",
+   "timepoint_weeks": 68,
+   "arm": "placebo",
+   "value": -5.7,
+   "unit": "%",
+   "who_counted": "everyone_randomised",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "the estimated mean body weight change from baseline was ... -5.7% for placebo",
+   "nct_id": "NCT03611582",
+   "acronym": "STEP 3",
+   "source_ref": "PMID:33625476",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Body weight change from baseline difference",
+   "timepoint_weeks": 68,
+   "arm": "semaglutide, 2.4 mg vs placebo",
+   "value": -10.3,
+   "unit": "percentage points",
+   "who_counted": "everyone_randomised",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "difference, -10.3 percentage points [95% CI, -12.0 to -8.6]",
+   "nct_id": "NCT03611582",
+   "acronym": "STEP 3",
+   "source_ref": "PMID:33625476",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in body weight (%) \u2014 in-trial observation period",
+   "timepoint_weeks": 68,
+   "arm": "Semaglutide",
+   "value": -16.5,
+   "unit": "%",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "In-trial observation period ... value: \"-16.5\"",
+   "nct_id": "NCT03611582",
+   "acronym": "STEP 3",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03611582",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in body weight (%) \u2014 in-trial observation period",
+   "timepoint_weeks": 68,
+   "arm": "Semaglutide placebo",
+   "value": -5.8,
+   "unit": "%",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "In-trial observation period ... value: \"-5.8\"",
+   "nct_id": "NCT03611582",
+   "acronym": "STEP 3",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03611582",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in body weight (%) \u2014 on-treatment observation period",
+   "timepoint_weeks": 68,
+   "arm": "Semaglutide",
+   "value": -17.6,
+   "unit": "%",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "On-treatment observation period ... value: \"-17.6\"",
+   "nct_id": "NCT03611582",
+   "acronym": "STEP 3",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03611582",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in body weight (%) \u2014 on-treatment observation period",
+   "timepoint_weeks": 68,
+   "arm": "Semaglutide placebo",
+   "value": -6.1,
+   "unit": "%",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "On-treatment observation period ... value: \"-6.1\"",
+   "nct_id": "NCT03611582",
+   "acronym": "STEP 3",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03611582",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Lost at least 5% of baseline body weight",
+   "timepoint_weeks": 68,
+   "arm": "semaglutide, 2.4 mg",
+   "value": 86.6,
+   "unit": "%",
+   "who_counted": "everyone_randomised",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "More participants treated with semaglutide vs placebo lost at least 5% of baseline body weight (86.6% vs 47.6%, respectively)",
+   "nct_id": "NCT03611582",
+   "acronym": "STEP 3",
+   "source_ref": "PMID:33625476",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Lost at least 5% of baseline body weight",
+   "timepoint_weeks": 68,
+   "arm": "placebo",
+   "value": 47.6,
+   "unit": "%",
+   "who_counted": "everyone_randomised",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "More participants treated with semaglutide vs placebo lost at least 5% of baseline body weight (86.6% vs 47.6%, respectively)",
+   "nct_id": "NCT03611582",
+   "acronym": "STEP 3",
+   "source_ref": "PMID:33625476",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Participants achieving body weight reduction \u22655% (Yes) \u2014 in-trial observation period",
+   "timepoint_weeks": 68,
+   "arm": "Semaglutide",
+   "value": 323.0,
+   "unit": "participants",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "In-trial observation period ... Yes ... value: \"323\"",
+   "nct_id": "NCT03611582",
+   "acronym": "STEP 3",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03611582",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Participants achieving body weight reduction \u22655% (Yes) \u2014 in-trial observation period",
+   "timepoint_weeks": 68,
+   "arm": "Semaglutide placebo",
+   "value": 90.0,
+   "unit": "participants",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "In-trial observation period ... Yes ... value: \"90\"",
+   "nct_id": "NCT03611582",
+   "acronym": "STEP 3",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03611582",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "body weight change from week 20 to week 68",
+   "timepoint_weeks": 48,
+   "arm": "continued subcutaneous semaglutide",
+   "value": -7.9,
+   "unit": "%",
+   "who_counted": "unclear",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "mean body weight change from week 20 to week 68 was -7.9% vs +6.9% with the switch to placebo",
+   "nct_id": "NCT03548987",
+   "acronym": "STEP 4",
+   "source_ref": "PMID:33755728",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "body weight change from week 20 to week 68",
+   "timepoint_weeks": 48,
+   "arm": "switched to placebo",
+   "value": 6.9,
+   "unit": "%",
+   "who_counted": "unclear",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "mean body weight change from week 20 to week 68 was -7.9% vs +6.9% with the switch to placebo",
+   "nct_id": "NCT03548987",
+   "acronym": "STEP 4",
+   "source_ref": "PMID:33755728",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "body weight change from week 20 to week 68 (between-arm difference)",
+   "timepoint_weeks": 48,
+   "arm": "continued subcutaneous semaglutide vs switched to placebo",
+   "value": -14.8,
+   "unit": "percentage points",
+   "who_counted": "unclear",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "difference, -14.8 [95% CI, -16.0 to -13.5] percentage points",
+   "nct_id": "NCT03548987",
+   "acronym": "STEP 4",
+   "source_ref": "PMID:33755728",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change From Randomisation to Week 68 in Body Weight (%) \u2014 In-trial",
+   "timepoint_weeks": 68,
+   "arm": "Semaglutide 2.4 mg",
+   "value": -8.3,
+   "unit": "Percentage point",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "\"In-trial\" ... \"value\": \"-8.3\"",
+   "nct_id": "NCT03548987",
+   "acronym": "STEP 4",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03548987",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change From Randomisation to Week 68 in Body Weight (%) \u2014 In-trial",
+   "timepoint_weeks": 68,
+   "arm": "Placebo",
+   "value": 6.5,
+   "unit": "Percentage point",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "\"In-trial\" ... \"value\": \"6.5\"",
+   "nct_id": "NCT03548987",
+   "acronym": "STEP 4",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03548987",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change From Randomisation to Week 68 in Body Weight (%) \u2014 On-treatment",
+   "timepoint_weeks": 68,
+   "arm": "Semaglutide 2.4 mg",
+   "value": -8.8,
+   "unit": "Percentage point",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "\"On-treatment\" ... \"value\": \"-8.8\"",
+   "nct_id": "NCT03548987",
+   "acronym": "STEP 4",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03548987",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change From Randomisation to Week 68 in Body Weight (%) \u2014 On-treatment",
+   "timepoint_weeks": 68,
+   "arm": "Placebo",
+   "value": 6.1,
+   "unit": "Percentage point",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "\"On-treatment\" ... \"value\": \"6.1\"",
+   "nct_id": "NCT03548987",
+   "acronym": "STEP 4",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03548987",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in Body Weight [Kilogram (Kg)]",
+   "timepoint_weeks": 68,
+   "arm": "Semaglutide 2.4 mg",
+   "value": -7.5,
+   "unit": "Kg",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "\"Change in Body Weight [Kilogram (Kg)]\" ... \"value\": \"-7.5\"",
+   "nct_id": "NCT03548987",
+   "acronym": "STEP 4",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03548987",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in Body Weight [Kilogram (Kg)]",
+   "timepoint_weeks": 68,
+   "arm": "Placebo",
+   "value": 5.7,
+   "unit": "Kg",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "\"Change in Body Weight [Kilogram (Kg)]\" ... \"value\": \"5.7\"",
+   "nct_id": "NCT03548987",
+   "acronym": "STEP 4",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03548987",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in Body Weight (run-in Week 0 to Week 68)",
+   "timepoint_weeks": 68,
+   "arm": "Semaglutide 2.4 mg",
+   "value": -17.7,
+   "unit": "Percentage point",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "\"Run-in (week 0) to week 68\" ... \"value\": \"-17.7\"",
+   "nct_id": "NCT03548987",
+   "acronym": "STEP 4",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03548987",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in Body Weight (run-in Week 0 to Week 68)",
+   "timepoint_weeks": 68,
+   "arm": "Placebo",
+   "value": -5.4,
+   "unit": "Percentage point",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "\"Run-in (week 0) to week 68\" ... \"value\": \"-5.4\"",
+   "nct_id": "NCT03548987",
+   "acronym": "STEP 4",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03548987",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Percentage change in body weight from baseline to Week 104 \u2014 in-trial observation period",
+   "timepoint_weeks": 104,
+   "arm": "Semaglutide 2.4 mg",
+   "value": -15.9,
+   "unit": "percentage change",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "In-trial observation period ... Semaglutide 2.4 mg: -15.9",
+   "nct_id": "NCT03693430",
+   "acronym": "STEP 5",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03693430",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Percentage change in body weight from baseline to Week 104 \u2014 in-trial observation period",
+   "timepoint_weeks": 104,
+   "arm": "Placebo",
+   "value": -1.9,
+   "unit": "percentage change",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "In-trial observation period ... Placebo: -1.9",
+   "nct_id": "NCT03693430",
+   "acronym": "STEP 5",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03693430",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Participants achieving body weight reduction \u22655% at Week 104 \u2014 in-trial observation period",
+   "timepoint_weeks": 104,
+   "arm": "Semaglutide 2.4 mg",
+   "value": 111.0,
+   "unit": "participants (Yes)",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "In-trial observation period ... Yes ... Semaglutide 2.4 mg: 111",
+   "nct_id": "NCT03693430",
+   "acronym": "STEP 5",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03693430",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Participants achieving body weight reduction \u22655% at Week 104 \u2014 in-trial observation period",
+   "timepoint_weeks": 104,
+   "arm": "Placebo",
+   "value": 44.0,
+   "unit": "participants (Yes)",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "In-trial observation period ... Yes ... Placebo: 44",
+   "nct_id": "NCT03693430",
+   "acronym": "STEP 5",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03693430",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Percentage change in body weight from baseline to Week 104 \u2014 on-treatment observation period",
+   "timepoint_weeks": 104,
+   "arm": "Semaglutide 2.4 mg",
+   "value": -17.3,
+   "unit": "percentage change",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "On-treatment observation period ... Semaglutide 2.4 mg: -17.3",
+   "nct_id": "NCT03693430",
+   "acronym": "STEP 5",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03693430",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Percentage change in body weight from baseline to Week 104 \u2014 on-treatment observation period",
+   "timepoint_weeks": 104,
+   "arm": "Placebo",
+   "value": -2.0,
+   "unit": "percentage change",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "On-treatment observation period ... Placebo: -2.0",
+   "nct_id": "NCT03693430",
+   "acronym": "STEP 5",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03693430",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Participants achieving body weight reduction \u22655% at Week 104 \u2014 on-treatment observation period",
+   "timepoint_weeks": 104,
+   "arm": "Semaglutide 2.4 mg",
+   "value": 110.0,
+   "unit": "participants (Yes)",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "On-treatment observation period ... Yes ... Semaglutide 2.4 mg: 110",
+   "nct_id": "NCT03693430",
+   "acronym": "STEP 5",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03693430",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Participants achieving body weight reduction \u22655% at Week 104 \u2014 on-treatment observation period",
+   "timepoint_weeks": 104,
+   "arm": "Placebo",
+   "value": 38.0,
+   "unit": "participants (Yes)",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "On-treatment observation period ... Yes ... Placebo: 38",
+   "nct_id": "NCT03693430",
+   "acronym": "STEP 5",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03693430",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in body weight from baseline to Week 104",
+   "timepoint_weeks": 104,
+   "arm": "Semaglutide 2.4 mg",
+   "value": -16.9,
+   "unit": "kg",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "Semaglutide 2.4 mg: -16.9",
+   "nct_id": "NCT03693430",
+   "acronym": "STEP 5",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03693430",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in body weight from baseline to Week 104",
+   "timepoint_weeks": 104,
+   "arm": "Placebo",
+   "value": -2.1,
+   "unit": "kg",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "Placebo: -2.1",
+   "nct_id": "NCT03693430",
+   "acronym": "STEP 5",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03693430",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Percentage change in body weight from baseline to Week 52",
+   "timepoint_weeks": 52,
+   "arm": "Semaglutide 2.4 mg",
+   "value": -15.8,
+   "unit": "percentage change",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "Semaglutide 2.4 mg: -15.8",
+   "nct_id": "NCT03693430",
+   "acronym": "STEP 5",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03693430",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Percentage change in body weight from baseline to Week 52",
+   "timepoint_weeks": 52,
+   "arm": "Placebo",
+   "value": -3.3,
+   "unit": "percentage change",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "Placebo: -3.3",
+   "nct_id": "NCT03693430",
+   "acronym": "STEP 5",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03693430",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Body weight change from baseline",
+   "timepoint_weeks": 68,
+   "arm": "Semaglutide",
+   "value": -15.8,
+   "unit": "%",
+   "who_counted": "unclear",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "The mean weight change from baseline was -15.8% with semaglutide",
+   "nct_id": "NCT04074161",
+   "acronym": "STEP 8",
+   "source_ref": "PMID:35015037",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Body weight change from baseline",
+   "timepoint_weeks": 68,
+   "arm": "Liraglutide",
+   "value": -6.4,
+   "unit": "%",
+   "who_counted": "unclear",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "-6.4% with liraglutide",
+   "nct_id": "NCT04074161",
+   "acronym": "STEP 8",
+   "source_ref": "PMID:35015037",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Body weight change from baseline",
+   "timepoint_weeks": 68,
+   "arm": "Pooled placebo",
+   "value": -1.9,
+   "unit": "%",
+   "who_counted": "unclear",
+   "is_primary": false,
+   "source": "paper",
+   "quote": "weight change with pooled placebo was -1.9%.",
+   "nct_id": "NCT04074161",
+   "acronym": "STEP 8",
+   "source_ref": "PMID:35015037",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Between-arm difference in body weight change from baseline",
+   "timepoint_weeks": 68,
+   "arm": "Semaglutide vs liraglutide",
+   "value": -9.4,
+   "unit": "percentage points",
+   "who_counted": "unclear",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "difference, -9.4 percentage points [95% CI, -12.0 to -6.8]",
+   "nct_id": "NCT04074161",
+   "acronym": "STEP 8",
+   "source_ref": "PMID:35015037",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change from baseline in body weight (%)",
+   "timepoint_weeks": 68,
+   "arm": "Semaglutide 2.4 mg",
+   "value": -16.4,
+   "unit": "%",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "\"value\": \"-16.4\"",
+   "nct_id": "NCT04074161",
+   "acronym": "STEP 8",
+   "source_ref": "https://clinicaltrials.gov/study/NCT04074161",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change from baseline in body weight (%)",
+   "timepoint_weeks": 68,
+   "arm": "Liraglutide 3.0 mg",
+   "value": -6.4,
+   "unit": "%",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "\"value\": \"-6.4\"",
+   "nct_id": "NCT04074161",
+   "acronym": "STEP 8",
+   "source_ref": "https://clinicaltrials.gov/study/NCT04074161",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change from baseline in body weight (%)",
+   "timepoint_weeks": 68,
+   "arm": "Pooled Placebo",
+   "value": -1.6,
+   "unit": "%",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "\"value\": \"-1.6\"",
+   "nct_id": "NCT04074161",
+   "acronym": "STEP 8",
+   "source_ref": "https://clinicaltrials.gov/study/NCT04074161",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change from baseline in body weight (kilograms (kg))",
+   "timepoint_weeks": 68,
+   "arm": "Semaglutide 2.4 mg",
+   "value": -15.8,
+   "unit": "kg",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "\"value\": \"-15.8\"",
+   "nct_id": "NCT04074161",
+   "acronym": "STEP 8",
+   "source_ref": "https://clinicaltrials.gov/study/NCT04074161",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change from baseline in body weight (kilograms (kg))",
+   "timepoint_weeks": 68,
+   "arm": "Liraglutide 3.0 mg",
+   "value": -6.8,
+   "unit": "kg",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "\"value\": \"-6.8\"",
+   "nct_id": "NCT04074161",
+   "acronym": "STEP 8",
+   "source_ref": "https://clinicaltrials.gov/study/NCT04074161",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change from baseline in body weight (kilograms (kg))",
+   "timepoint_weeks": 68,
+   "arm": "Pooled Placebo",
+   "value": -1.4,
+   "unit": "kg",
+   "who_counted": "observed_at_timepoint",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "\"value\": \"-1.4\"",
+   "nct_id": "NCT04074161",
+   "acronym": "STEP 8",
+   "source_ref": "https://clinicaltrials.gov/study/NCT04074161",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in BMI (%)",
+   "timepoint_weeks": 68,
+   "arm": "Semaglutide 2.4 mg",
+   "value": -16.2,
+   "unit": "%",
+   "who_counted": "everyone_randomised",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "The full analysis set (FAS) included all randomized participants according to the intention-to-treat principle.",
+   "nct_id": "NCT04102189",
+   "acronym": "STEP TEENS",
+   "source_ref": "https://clinicaltrials.gov/study/NCT04102189",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in BMI (%)",
+   "timepoint_weeks": 68,
+   "arm": "Placebo",
+   "value": -0.1,
+   "unit": "%",
+   "who_counted": "everyone_randomised",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "The full analysis set (FAS) included all randomized participants according to the intention-to-treat principle.",
+   "nct_id": "NCT04102189",
+   "acronym": "STEP TEENS",
+   "source_ref": "https://clinicaltrials.gov/study/NCT04102189",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in body weight (kg)",
+   "timepoint_weeks": 68,
+   "arm": "Semaglutide 2.4 mg",
+   "value": -15.7,
+   "unit": "kg",
+   "who_counted": "everyone_randomised",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "FAS included all randomized participants according to the intention-to-treat principle.",
+   "nct_id": "NCT04102189",
+   "acronym": "STEP TEENS",
+   "source_ref": "https://clinicaltrials.gov/study/NCT04102189",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in body weight (kg)",
+   "timepoint_weeks": 68,
+   "arm": "Placebo",
+   "value": 2.3,
+   "unit": "kg",
+   "who_counted": "everyone_randomised",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "FAS included all randomized participants according to the intention-to-treat principle.",
+   "nct_id": "NCT04102189",
+   "acronym": "STEP TEENS",
+   "source_ref": "https://clinicaltrials.gov/study/NCT04102189",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in body weight (%)",
+   "timepoint_weeks": 68,
+   "arm": "Semaglutide 2.4 mg",
+   "value": -14.8,
+   "unit": "%",
+   "who_counted": "everyone_randomised",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "FAS included all randomized participants according to the intention-to-treat principle.",
+   "nct_id": "NCT04102189",
+   "acronym": "STEP TEENS",
+   "source_ref": "https://clinicaltrials.gov/study/NCT04102189",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in body weight (%)",
+   "timepoint_weeks": 68,
+   "arm": "Placebo",
+   "value": 2.3,
+   "unit": "%",
+   "who_counted": "everyone_randomised",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "FAS included all randomized participants according to the intention-to-treat principle.",
+   "nct_id": "NCT04102189",
+   "acronym": "STEP TEENS",
+   "source_ref": "https://clinicaltrials.gov/study/NCT04102189",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Percentage change in BMI from baseline",
+   "timepoint_weeks": 68,
+   "arm": "semaglutide group",
+   "value": -16.1,
+   "unit": "%",
+   "who_counted": "unclear",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "The mean change in BMI from baseline to week 68 was -16.1% with semaglutide",
+   "nct_id": "NCT04102189",
+   "acronym": "STEP TEENS",
+   "source_ref": "PMID:36322838",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Percentage change in BMI from baseline",
+   "timepoint_weeks": 68,
+   "arm": "placebo group",
+   "value": 0.6,
+   "unit": "%",
+   "who_counted": "unclear",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "The mean change in BMI from baseline to week 68 was -16.1% with semaglutide and 0.6% with placebo",
+   "nct_id": "NCT04102189",
+   "acronym": "STEP TEENS",
+   "source_ref": "PMID:36322838",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Percentage change in BMI from baseline",
+   "timepoint_weeks": 68,
+   "arm": "semaglutide group vs placebo group",
+   "value": -16.7,
+   "unit": "percentage points",
+   "who_counted": "unclear",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "estimated difference, -16.7 percentage points",
+   "nct_id": "NCT04102189",
+   "acronym": "STEP TEENS",
+   "source_ref": "PMID:36322838",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Weight loss of 5% or more",
+   "timepoint_weeks": 68,
+   "arm": "semaglutide group",
+   "value": 73.0,
+   "unit": "%",
+   "who_counted": "unclear",
+   "is_primary": false,
+   "source": "paper",
+   "quote": "95 of 131 participants (73%) in the semaglutide group",
+   "nct_id": "NCT04102189",
+   "acronym": "STEP TEENS",
+   "source_ref": "PMID:36322838",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Weight loss of 5% or more",
+   "timepoint_weeks": 68,
+   "arm": "placebo group",
+   "value": 18.0,
+   "unit": "%",
+   "who_counted": "unclear",
+   "is_primary": false,
+   "source": "paper",
+   "quote": "11 of 62 participants (18%) in the placebo group",
+   "nct_id": "NCT04102189",
+   "acronym": "STEP TEENS",
+   "source_ref": "PMID:36322838",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "HbA1c change from baseline",
+   "timepoint_weeks": 30,
+   "arm": "0\u00b75 mg semaglutide",
+   "value": -1.45,
+   "unit": "%",
+   "who_counted": "everyone_randomised",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "HbA1c significantly decreased by 1\u00b745% (95% CI -1\u00b765 to -1\u00b726) with 0\u00b75 mg semaglutide",
+   "nct_id": "NCT02054897",
+   "acronym": "SUSTAIN 1",
+   "source_ref": "PMID:28110911",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "HbA1c change from baseline",
+   "timepoint_weeks": 30,
+   "arm": "1\u00b70 mg semaglutide",
+   "value": -1.55,
+   "unit": "%",
+   "who_counted": "everyone_randomised",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "significantly decreased by 1\u00b755% (-1\u00b774 to -1\u00b736) with 1\u00b70 mg semaglutide",
+   "nct_id": "NCT02054897",
+   "acronym": "SUSTAIN 1",
+   "source_ref": "PMID:28110911",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "HbA1c change from baseline",
+   "timepoint_weeks": 30,
+   "arm": "placebo",
+   "value": -0.02,
+   "unit": "%",
+   "who_counted": "everyone_randomised",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "non-significantly decreased by 0\u00b702% (-0\u00b723 to 0\u00b718) with placebo",
+   "nct_id": "NCT02054897",
+   "acronym": "SUSTAIN 1",
+   "source_ref": "PMID:28110911",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Bodyweight change from baseline",
+   "timepoint_weeks": 30,
+   "arm": "0\u00b75 mg semaglutide",
+   "value": -3.73,
+   "unit": "kg",
+   "who_counted": "everyone_randomised",
+   "is_primary": false,
+   "source": "paper",
+   "quote": "bodyweight significantly decreased by 3\u00b773 kg (95% CI -4\u00b754 to -2\u00b791) with 0\u00b75 mg semaglutide",
+   "nct_id": "NCT02054897",
+   "acronym": "SUSTAIN 1",
+   "source_ref": "PMID:28110911",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Bodyweight change from baseline",
+   "timepoint_weeks": 30,
+   "arm": "1\u00b70 mg semaglutide",
+   "value": -4.53,
+   "unit": "kg",
+   "who_counted": "everyone_randomised",
+   "is_primary": false,
+   "source": "paper",
+   "quote": "significantly decreased by 4\u00b753 kg (-5\u00b734 to -3\u00b772) with 1\u00b70 mg semaglutide",
+   "nct_id": "NCT02054897",
+   "acronym": "SUSTAIN 1",
+   "source_ref": "PMID:28110911",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Bodyweight change from baseline",
+   "timepoint_weeks": 30,
+   "arm": "placebo",
+   "value": -0.98,
+   "unit": "kg",
+   "who_counted": "everyone_randomised",
+   "is_primary": false,
+   "source": "paper",
+   "quote": "non-significantly decreased by 0\u00b798 kg (-1\u00b782 to -0\u00b713) with placebo",
+   "nct_id": "NCT02054897",
+   "acronym": "SUSTAIN 1",
+   "source_ref": "PMID:28110911",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in HbA1c (Glycosylated Haemoglobin)",
+   "timepoint_weeks": 30,
+   "arm": "Semaglutide 0.5 mg",
+   "value": -1.47,
+   "unit": "Percentage of HbA1c",
+   "who_counted": "unclear",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "\"title\": \"Change in HbA1c (Glycosylated Haemoglobin)\"; \"Semaglutide 0.5 mg\", \"value\": \"-1.47\"",
+   "nct_id": "NCT02054897",
+   "acronym": "SUSTAIN 1",
+   "source_ref": "https://clinicaltrials.gov/study/NCT02054897",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in HbA1c (Glycosylated Haemoglobin)",
+   "timepoint_weeks": 30,
+   "arm": "Semaglutide 1.0 mg",
+   "value": -1.56,
+   "unit": "Percentage of HbA1c",
+   "who_counted": "unclear",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "\"title\": \"Change in HbA1c (Glycosylated Haemoglobin)\"; \"Semaglutide 1.0 mg\", \"value\": \"-1.56\"",
+   "nct_id": "NCT02054897",
+   "acronym": "SUSTAIN 1",
+   "source_ref": "https://clinicaltrials.gov/study/NCT02054897",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in HbA1c (Glycosylated Haemoglobin)",
+   "timepoint_weeks": 30,
+   "arm": "Placebo",
+   "value": 0.0,
+   "unit": "Percentage of HbA1c",
+   "who_counted": "unclear",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "\"title\": \"Change in HbA1c (Glycosylated Haemoglobin)\"; \"Placebo\", \"value\": \"-0.00\"",
+   "nct_id": "NCT02054897",
+   "acronym": "SUSTAIN 1",
+   "source_ref": "https://clinicaltrials.gov/study/NCT02054897",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in Body Weight",
+   "timepoint_weeks": 30,
+   "arm": "Semaglutide 0.5 mg",
+   "value": -3.68,
+   "unit": "kilogram(s)",
+   "who_counted": "unclear",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "\"title\": \"Change in Body Weight\"; \"Semaglutide 0.5 mg\", \"value\": \"-3.68\"",
+   "nct_id": "NCT02054897",
+   "acronym": "SUSTAIN 1",
+   "source_ref": "https://clinicaltrials.gov/study/NCT02054897",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in Body Weight",
+   "timepoint_weeks": 30,
+   "arm": "Semaglutide 1.0 mg",
+   "value": -4.67,
+   "unit": "kilogram(s)",
+   "who_counted": "unclear",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "\"title\": \"Change in Body Weight\"; \"Semaglutide 1.0 mg\", \"value\": \"-4.67\"",
+   "nct_id": "NCT02054897",
+   "acronym": "SUSTAIN 1",
+   "source_ref": "https://clinicaltrials.gov/study/NCT02054897",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in Body Weight",
+   "timepoint_weeks": 30,
+   "arm": "Placebo",
+   "value": -0.89,
+   "unit": "kilogram(s)",
+   "who_counted": "unclear",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "\"title\": \"Change in Body Weight\"; \"Placebo\", \"value\": \"-0.89\"",
+   "nct_id": "NCT02054897",
+   "acronym": "SUSTAIN 1",
+   "source_ref": "https://clinicaltrials.gov/study/NCT02054897",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in HbA1c",
+   "timepoint_weeks": 26,
+   "arm": "Oral Semaglutide 3 mg",
+   "value": -0.9,
+   "unit": "percentage points",
+   "who_counted": "everyone_randomised",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "In-trial: Oral Semaglutide 3 mg, -0.9",
+   "nct_id": "NCT02906930",
+   "acronym": "PIONEER 1",
+   "source_ref": "https://clinicaltrials.gov/study/NCT02906930",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in HbA1c",
+   "timepoint_weeks": 26,
+   "arm": "Oral Semaglutide 7 mg",
+   "value": -1.3,
+   "unit": "percentage points",
+   "who_counted": "everyone_randomised",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "In-trial: Oral Semaglutide 7 mg, -1.3",
+   "nct_id": "NCT02906930",
+   "acronym": "PIONEER 1",
+   "source_ref": "https://clinicaltrials.gov/study/NCT02906930",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in HbA1c",
+   "timepoint_weeks": 26,
+   "arm": "Oral Semaglutide 14 mg",
+   "value": -1.5,
+   "unit": "percentage points",
+   "who_counted": "everyone_randomised",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "In-trial: Oral Semaglutide 14 mg, -1.5",
+   "nct_id": "NCT02906930",
+   "acronym": "PIONEER 1",
+   "source_ref": "https://clinicaltrials.gov/study/NCT02906930",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in HbA1c",
+   "timepoint_weeks": 26,
+   "arm": "Placebo",
+   "value": -0.3,
+   "unit": "percentage points",
+   "who_counted": "everyone_randomised",
+   "is_primary": true,
+   "source": "registry",
+   "quote": "In-trial: Placebo, -0.3",
+   "nct_id": "NCT02906930",
+   "acronym": "PIONEER 1",
+   "source_ref": "https://clinicaltrials.gov/study/NCT02906930",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "HbA1c change (placebo-adjusted treatment difference)",
+   "timepoint_weeks": 26,
+   "arm": "oral semaglutide 3 mg vs placebo",
+   "value": -0.6,
+   "unit": "percentage points",
+   "who_counted": "everyone_randomised",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "treatment policy estimand, -0.6% [3 mg]",
+   "nct_id": "NCT02906930",
+   "acronym": "PIONEER 1",
+   "source_ref": "PMID:31186300",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "HbA1c change (placebo-adjusted treatment difference)",
+   "timepoint_weeks": 26,
+   "arm": "oral semaglutide 7 mg vs placebo",
+   "value": -0.9,
+   "unit": "percentage points",
+   "who_counted": "everyone_randomised",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "treatment policy estimand, -0.9% [7 mg]",
+   "nct_id": "NCT02906930",
+   "acronym": "PIONEER 1",
+   "source_ref": "PMID:31186300",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "HbA1c change (placebo-adjusted treatment difference)",
+   "timepoint_weeks": 26,
+   "arm": "oral semaglutide 14 mg vs placebo",
+   "value": -1.1,
+   "unit": "percentage points",
+   "who_counted": "everyone_randomised",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "treatment policy estimand, -1.1% [14 mg]",
+   "nct_id": "NCT02906930",
+   "acronym": "PIONEER 1",
+   "source_ref": "PMID:31186300",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in body weight",
+   "timepoint_weeks": 26,
+   "arm": "Oral Semaglutide 3 mg",
+   "value": -1.5,
+   "unit": "kg",
+   "who_counted": "everyone_randomised",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "In-trial: Oral Semaglutide 3 mg, -1.5",
+   "nct_id": "NCT02906930",
+   "acronym": "PIONEER 1",
+   "source_ref": "https://clinicaltrials.gov/study/NCT02906930",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in body weight",
+   "timepoint_weeks": 26,
+   "arm": "Oral Semaglutide 7 mg",
+   "value": -2.6,
+   "unit": "kg",
+   "who_counted": "everyone_randomised",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "In-trial: Oral Semaglutide 7 mg, -2.6",
+   "nct_id": "NCT02906930",
+   "acronym": "PIONEER 1",
+   "source_ref": "https://clinicaltrials.gov/study/NCT02906930",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in body weight",
+   "timepoint_weeks": 26,
+   "arm": "Oral Semaglutide 14 mg",
+   "value": -4.0,
+   "unit": "kg",
+   "who_counted": "everyone_randomised",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "In-trial: Oral Semaglutide 14 mg, -4.0",
+   "nct_id": "NCT02906930",
+   "acronym": "PIONEER 1",
+   "source_ref": "https://clinicaltrials.gov/study/NCT02906930",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in body weight",
+   "timepoint_weeks": 26,
+   "arm": "Placebo",
+   "value": -1.4,
+   "unit": "kg",
+   "who_counted": "everyone_randomised",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "In-trial: Placebo, -1.4",
+   "nct_id": "NCT02906930",
+   "acronym": "PIONEER 1",
+   "source_ref": "https://clinicaltrials.gov/study/NCT02906930",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Primary cardiovascular composite (cardiovascular death, nonfatal myocardial infarction, or nonfatal stroke)",
+   "timepoint_weeks": null,
+   "arm": "semaglutide",
+   "value": 569.0,
+   "unit": "patients (6.5%)",
+   "who_counted": "unclear",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "A primary cardiovascular end-point event occurred in 569 of the 8803 patients (6.5%) in the semaglutide group",
+   "nct_id": "NCT03574597",
+   "acronym": "SELECT",
+   "source_ref": "PMID:37952131",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Primary cardiovascular composite (cardiovascular death, nonfatal myocardial infarction, or nonfatal stroke)",
+   "timepoint_weeks": null,
+   "arm": "placebo",
+   "value": 701.0,
+   "unit": "patients (8.0%)",
+   "who_counted": "unclear",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "and in 701 of the 8801 patients (8.0%) in the placebo group",
+   "nct_id": "NCT03574597",
+   "acronym": "SELECT",
+   "source_ref": "PMID:37952131",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Primary cardiovascular composite (hazard ratio)",
+   "timepoint_weeks": null,
+   "arm": "semaglutide vs placebo",
+   "value": 0.8,
+   "unit": "hazard ratio (95% CI 0.72\u20130.90; P<0.001)",
+   "who_counted": "unclear",
+   "is_primary": true,
+   "source": "paper",
+   "quote": "(hazard ratio, 0.80; 95% confidence interval, 0.72 to 0.90; P<0.001)",
+   "nct_id": "NCT03574597",
+   "acronym": "SELECT",
+   "source_ref": "PMID:37952131",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in body weight",
+   "timepoint_weeks": 104,
+   "arm": "Semaglutide",
+   "value": -9.39,
+   "unit": "percentage change in body weight",
+   "who_counted": "everyone_randomised",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "FAS included all randomised participants. All participants were analyzed according to the treatment to which they were assigned at randomisation.",
+   "nct_id": "NCT03574597",
+   "acronym": "SELECT",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03574597",
+   "review_status": "agent_reconciled"
+  },
+  {
+   "outcome": "Change in body weight",
+   "timepoint_weeks": 104,
+   "arm": "Placebo",
+   "value": -0.87,
+   "unit": "percentage change in body weight",
+   "who_counted": "everyone_randomised",
+   "is_primary": false,
+   "source": "registry",
+   "quote": "FAS included all randomised participants. All participants were analyzed according to the treatment to which they were assigned at randomisation.",
+   "nct_id": "NCT03574597",
+   "acronym": "SELECT",
+   "source_ref": "https://clinicaltrials.gov/study/NCT03574597",
+   "review_status": "agent_reconciled"
+  }
+ ],
+ "metadata": {
+  "as_of": "2026-12-08",
+  "coverage": "10 semaglutide trials: STEP 1, STEP 2, STEP 3, STEP 4, STEP 5, STEP 8, STEP TEENS, SUSTAIN 1, PIONEER 1, SELECT",
+  "gaps": [
+   "STEP 5: no paper links back to the trial; registry only"
+  ],
+  "who_counted": "everyone_randomised = all who started, even if they stopped the drug (treatment-policy; usual paper headline). if_all_stayed_on_drug = estimate had everyone kept taking it (trial-product). observed_at_timepoint = mean of those actually measured at that visit (typical registry results table).",
+  "review": "Records are agent-reconciled, not yet human-reviewed."
+ }
+}
